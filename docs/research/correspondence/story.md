@@ -1,153 +1,137 @@
 # The story of the one soul: read-through
 
-Step 2 of the reading (README §2). This file reads the translation in `reading/` through as one story. It names only movements the text itself repeats. Certainty marks are as in README §1; where a step of the story rests on grey verses alone, the mark is given.
+Step 2 of the reading (README §4). This file reads the chapter readings in `reading/` through as one story. Certainty marks are as in README §1. Where a step rests on grey verses alone, the mark says so.
 
 ## 1. Movements the text repeats
 
-These are found in the translation. None was assumed before it.
+These are found in the reading. None was assumed before it.
 
-1. **Recognition without reception.** The inner names of truth are spoken first by parts that do not receive it. Each time the speaker is silenced, or itself condemns what it names:
-   - the foreign occupants: "the holy one of God" (4:34), "the son of God" (4:41), "son of the Most High God" (8:28);
-   - the governing centre: "the Anointed One", "the Son of God" (22:67–71);
-   - the outer rule: "the King of the Jews" (23:3).
+1. **Recognition without reception.** The inner names of truth are spoken first by what does not receive it. Each time the speaker is silenced, or itself condemns what it names:
+   - the occupants: "the holy one of God" (4:34), "the son of God" (4:41), "son of the Highest God" (8:28);
+   - the council: "the Anointed One", "the son of God" (22:67–70);
+   - the governor: "the king of the Judeans" (23:3).
 
-   Recognition that comes with reception runs a different way. Faith names the inner form and is told to keep silent (9:20–21). The source names it (9:35). Two powers recognise truth when it gives them bread (24:30–31).
-2. **The own claims; the lowly receive.**
+   Recognition that comes with reception runs another way. Peter names "the Anointed One of God" and is told to tell no one (9:20–21). The voice from the cloud names "my son, the beloved" (9:35). Two on the road know truth when it gives them the loaf (24:30–31).
+2. **What claims, and what receives.**
 
-   | The own | The lowly |
+   | What claims | What receives |
    |---|---|
-   | the inherited formation (4:23–29) | Capernaum and the towns |
-   | Israel | the centurion (7:9) |
-   | the self-righteous host | the strayed woman (7:36–50) |
-   | the invited guests | the poor and the lame (14:16–24) |
-   | the Pharisee | the tax collector (18:10–14) |
-   | the rich ruler (18:18–23) | Zacchaeus (19:1–10) |
-   | the nine | the Samaritan (17:11–19) |
-   | natural kin | those who hear and do (8:20–21; 11:27–28) |
+   | the fatherland (4:23–29) | Capernaum and the other cities (4:31–43) |
+   | Israel | the centurion's trust (7:9 ◊) |
+   | the host who gave no water, kiss or oil | the woman at truth's feet (7:44–47) |
+   | the invited guests | the destitute, crippled, blind and lame (14:18–23) |
+   | the Pharisee, praying toward himself | the tax collector, far off (18:11–14) |
+   | the ruler, very rich (18:18–23) | Zacchaeus, giving half (19:8) |
+   | the nine | the Samaritan who turns back (17:15–18) |
+   | mother and brothers | those who hear and do (8:20–21 ◊; 11:27–28) |
 
-3. **Holding against letting go.**
-   - Parts that hold: the rich fool (12:16–21), the rich man (16:19–31), the ruler (18:23), the servant who hid the mina (19:20–26).
-   - Parts that let go: the powers who leave everything (5:11), the sent powers who take nothing (9:3; 10:4), the steward who releases debts (16:1–9), Zacchaeus (19:8).
-   - "Whoever wants to save his life will lose it" (9:24).
-4. **Outer and inner.** The text names the degrees itself:
-   - the cup cleaned outside and full inside (11:39–41);
-   - the mouth speaking from the heart (6:45);
-   - the tree known by its fruit (6:43–44);
-   - "God knows your hearts" (16:15);
-   - "the kingdom of God is within you" (17:21).
-5. **Rest is for freeing.** On the sabbath truth teaches (4:31) and heals:
-   - the withered hand (6:6–10);
-   - the bent woman (13:10–16);
-   - the following powers eat on the sabbath (6:1–5).
-
-   The last sabbath is kept in rest at the tomb (23:56), and the first day follows (24:1).
-6. **Bread taken, blessed, broken, given.** At the feeding (9:16), at the supper (22:19), at Emmaus (24:30). The same act feeds the multitude, gives truth's outer form, and opens the eyes.
-7. **The inner form is named when its rejection is told.** Truth calls itself "the son of man" whenever it speaks of being rejected and handed over (9:22; 9:44; 17:25; 22:22; 22:48; 24:7).
-8. **Elevation, then descent.** The pattern recurs:
-   - the mountain and the choosing, then the level place (6:12–17);
-   - the mountain of the transfiguration, then the boy below (9:28–42);
-   - the nights on Olivet, then the mornings in the temple (21:37–38);
-   - the kneeling on the Mount of Olives, then the handing over (22:41–48).
-9. **States closing and opening.**
-   - The sun setting before the healings, then day (4:40–42).
-   - The night of prayer, then the choosing (6:12–13).
-   - The day declining before the feeding (9:12).
-   - Day, and the council sits (22:66).
-   - Darkness at midday (23:44): the order inverted.
-   - Dawn at the tomb (24:1).
-   - Evening at Emmaus (24:29 g).
-10. **From the periphery to the centre, and away.** The route runs:
-    1. Galilee (4:31);
-    2. the assemblies of Judea (4:44 g);
-    3. a Samaritan village (9:52);
-    4. "on the way to Jerusalem", between Samaria and Galilee (17:11);
-    5. Jericho (18:35);
-    6. "near Jerusalem" (19:11);
-    7. the temple (20:1; 21:37–38);
-    8. the council, Pilate and Herod in Jerusalem (22–23);
-    9. the tomb;
-    10. Emmaus, away from Jerusalem (24:13).
+3. **Holding and letting go.**
+   - Holding: the rich man's barns (12:16–21; the barns 12:17–18 g), the rich man at his gate (16:19–31), the ruler (18:23), the slave who laid the mina away (19:20 g–23).
+   - Letting go: those who fish let go of everything (5:11); the twelve and the seventy carry nothing (9:3; 10:4); the manager has the debts written down (16:5–7); Zacchaeus gives half and repays fourfold (19:8).
+   - "Whoever wants to save his soul will destroy it" (9:24).
+4. **Outer and inner, named by the text itself.** The cup cleaned outside, full inside; "did not the one who made the outside also make the inside?" (11:39–40). The mouth speaks out of the overflow of the heart (6:45). The tree is known by its fruit (6:43–44). "God knows your hearts" (16:15). "The kingdom of God is inside you" (17:21).
+5. **The day of rest is for loosing.** On the sabbaths truth teaches (4:31) and the learners eat (6:1–5). On another sabbath truth asks whether it is permitted to do good or evil, to save a soul or destroy it (6:9; the hand restored, 6:10 g). A daughter of Abraham bound eighteen years is loosed on the sabbath (13:16; the healing itself 13:10–13 g). The last sabbath is kept in rest by the commandment (23:56), and the first of the week follows (24:1).
+6. **The one who loses is the one who seeks.** The owner who lost the sheep goes after it; the woman who lost the drachma searches the house (15:4, 15:8). "The son of the human came to seek and to save what was lost" (19:10).
+7. **Pairs, each side treated in its own way.** The sheep lost outside and carried in, the drachma lost inside and found by light (15:4–10). The seed thrown into the garden that grows into view, the leaven hidden in the flour that changes the whole (13:19–21). The new garment torn, the new wine that bursts the old skins (5:36–38). Two on one bed, two grinding (17:34–35 g).
+8. **Bread taken, blessed, broken, given.** At the feeding (9:16), at the supper (22:19), at Emmaus (24:30). The same act feeds everyone, gives truth's body, and opens the eyes.
+9. **"The son of the human" where rejection, handing over and coming are told.** Rejection and handing over: 9:22; 9:44; 17:25; 22:22; 22:48; 24:7. Coming: 9:26; 12:40; 17:24 g; 21:27 ◊; 22:69. Authority: 5:24; 6:5.
+10. **Going up, then coming down.** The night of prayer on the mountain, then the level place (6:12–17). The mountain of prayer, then the boy below (9:28–37 g). The nights on the mountain of Olives, the mornings in the temple (21:37–38). Kneeling, then the kiss (22:41–48).
+11. **States closing and opening.** The sun setting before the healings, then day (4:40–42). The night of prayer, then the choosing (6:12–13). The day declining before the feeding (9:12). Day, and the council sits (22:66). Darkness at the sixth hour (23:44). Deep dawn at the tomb (24:1). Evening at Emmaus (24:29 g).
+12. **From the edge to the centre, and away.** Capernaum and the cities of Galilee (4:31–43); the assemblies of Judea (4:44 g); a village of Samaritans (9:52); "on the way to Jerusalem", through Samaria and Galilee (17:11); Jericho (18:35; 19:1 g); "near Jerusalem" (19:11); the temple (20:1; 21:37–38); the council, the governor and Herod (22:66–23:25); the tomb (23:53); Emmaus, away from Jerusalem (24:13).
+13. **Numbers that qualify a whole.** Twelve: the chosen (6:13), the girl's years and the woman's years as one span (8:42–43), the baskets left over (9:17). Seventy (10:1). A hundred sheep and ten drachmas (15:4, 15:8). Ten leprous men (17:12 ◊). Ten slaves and ten minas (19:13). Five loaves (9:13). Three measures of flour (13:21). Three times (22:34; 23:22). The third day (9:22; 24:7; 24:21).
 
 ## 2. The story
 
-**The soul before.** The soul is ruled from outside. Its time is counted from the emperor, its centre is held by his governor, and its outer degree is divided among partial rulers (3:1). Nothing in it is shaped from within. The preparing state lies behind it: "the law and the prophets were until John; since then the kingdom of God is proclaimed" (16:16). The story begins at that "since then".
+The story is told in the voice of the chapter readings: present tense, first person plural, the central figure called "truth". Where the letter has a seam, the story has one too.
 
-**Truth comes down into the outer degree.** Truth, Divine Truth in outer form, comes down into a settled structure of the soul's outer degree and teaches there in the states of rest (4:31–32). The first thing in the soul to recognise what this truth is inwardly is a foreign occupant in the place of learned teaching. It names the inner form and is silenced and put out, and the soul is not harmed (4:33–35). The soul's inherited formation hears of what truth has done and claims it as its due. When truth does not perform for it, the formation expels truth to the edge of its own foundation, and truth passes through (4:16–30). Every infirmity of the outer degree is brought to truth as a state closes. The foreign parts name the inner form again and are silenced again. The healed parts try to keep truth, and it goes on, because it is sent to every structure (4:40–44).
+**Chapter 1 (Luke 3:1; 4:16–44).** Our years are counted from a ruler who is not here. The centre of us is governed by a man he appointed, and the rest of us is shared out among lesser rulers, each over a part of his own. Nothing in us is ruled from inside [3:1]. Into one of the settled places at the edge of us something comes down, and on the days when our own work stops it teaches, and what it says carries an authority of its own [4:31–32]. In the place where we keep what we were taught, something unclean that has moved into one of us cries out, says "us", and knows exactly what it faces: the holy one of God. It is muzzled and goes, and the one it lived in is not harmed at all [4:33–35]. Truth comes to what we were brought up as, and stands up to read there; it says itself what it will be told: physician, heal yourself, do here what we heard was done elsewhere. It is thrown out, taken to the brow of the height that upbringing is built on, and passes through the middle and goes on [4:16, 4:23, 4:29–30]. As the sun goes down on our own day, everything sick is brought to it, and it lays its hands on each one. When day comes the crowds in us try to hold it back, and it goes on, because for this it was sent [4:40–43].
 
-**Truth gathers its powers.** At truth's word, faith gathers from the soul's depths a fullness its structures cannot hold. It sees its own state, and is turned to gathering the soul's parts into life; the powers leave everything (5:1–11). Truth cleanses what is corrupted and sends it back to the order the soul has received (5:12–14). It names its own inner form for the first time when it releases a paralysed part: "the son of man has authority on earth" (5:24 ◊). It eats with the parts that serve the outer rule. It calls itself physician to the sick and bridegroom to those who are with it. It says that new truth needs new forms (5:27–38). On the days of rest it shows that the inner form is lord of rest, and that rest is for life (6:1–11). After a night of prayer on the mountain it chooses a complete set of powers, with the one that will hand it over among them (6:12–16).
+**Chapter 2 (Luke 5:1–6:11).** At the edge of the water two boats stand empty and the nets are being washed [5:2]. Astonishment seizes those who fish, at a catch the certain text does not tell [5:9]. They are told that from now on they will be catching humans alive, and they let go of everything and follow [5:10–11]. Something full of leprosy is touched and made clean and sent to the priest, as the law commands [5:12–14]. Something paralysed, carried by others, hears that its sins are let go, and that the son of the human has authority on the earth to let sins go: get up [5:18–24]. Something sitting at its post, collecting for a ruler outside, is told to follow [5:27]. The part of us that keeps the rule by its outside grumbles that truth eats with what has gone wrong; truth answers that the physician is for those in a bad way [5:30–31]. While the bridegroom is with us there is no fasting. New wine must go into new skins [5:34–38]. On a day of rest the parts of us that learn pluck grain and eat, and the son of the human is lord also of the sabbath [6:1–5]. On another, in the place where we keep what we were taught, there is someone whose right hand is dry, and truth asks whether on the sabbath it is permitted to do good or to do evil, to save a soul or to destroy it [6:6–9]. The hand is restored [6:10 g].
 
-**Truth teaches the whole soul.** On the level place truth speaks to the whole soul, from its centre to its outermost coast (6:17–49):
-- the states that claim nothing are where the soul is ruled from within;
-- what is full has nothing to receive;
-- the soul is to meet what opposes it within as the source does, giving without return;
-- what comes forth from the soul shows what it is;
-- hearing must go down into doing.
+**Chapter 3 (Luke 6:12–49).** Truth goes up to pray and stays the whole night. At day it calls everything in us that learns from it and chooses twelve [6:12–13]. It comes down and stands among us on level ground, and the whole of us is there, from the centre to the far coast at our edge, and power goes out from it and cures all [6:17–19]. Whatever in us has nothing is fortunate, because the kingdom of God is theirs; whatever is rich has already been paid in full [6:20, 6:24]. We are to love what is our enemy and give without asking back, and to become compassionate as our Father is compassionate [6:27–36]. The measure we use is measured back to us [6:38]. We see the splinter and do not consider the beam [6:41–42]. Each thing in us is known by its fruit, and the mouth speaks out of what overflows in the heart [6:43–45]. Truth asks why we call it "lord, lord" and do not do what it says [6:46]. The house on the rock and the house without a foundation rest on grey verses [6:47–49 g].
 
-**The soul begins to recognise.** A part in the service of the outer rule knows that truth's word alone acts (7:1–10). A dead offspring is given back to its bereft state (7:11–17). The preparing state asks whether this is what it prepared for, and is answered by what truth does (7:18–28). A strayed part gives everything at truth's feet, while the self-righteous keeping gives nothing (7:36–50). Freed affections provide for truth (8:1–3). The sower and the lamp put everything on the soul's hearing (8:4–18). Truth's kin are those that hear and do (8:20–21). The powers ask "who is this?" when truth calms the storm in the soul's mass of knowing (8:22–25). Across the water a whole army of occupants names the inner form and goes down with the unclean appetites (8:26–39, outcome grey). A bearing part touches truth's outermost edge in faith and is healed (8:43–48). Truth gives its own power to its powers and sends them out with nothing of their own (9:1–6). The partial ruler of the outer degree can explain truth only by what it knows (9:7–9). The little the powers have, turned to the source and given through them, feeds the whole multitude (9:10–17).
+**Chapter 4 (Luke 7:1–50).** Something in us that commands a hundred for a rule from outside has a slave about to come to his end [7:2]. Truth marvels: not even in Israel has it found such trust [7:9 ◊]. The healing is told only in grey verses [7:10 g]. At the gate of a city someone dead is being carried out, the only son of a widow. Truth touches the bier, and everything carrying the dead stands still. The dead one sits up and speaks, and truth gives him to his mother [7:12–15]. We say a great prophet has been raised among us [7:16]. The preparing asks whether this is the one who is coming, and is answered with what is seen and heard: the blind see, the lame walk, the dead are raised, what has nothing hears good news [7:19–22]. The preparing is the messenger sent before the face, and the lesser one in the kingdom is greater than it [7:27–28]. At the table of the part that keeps the rule by its outside, a woman who has gone wrong stands behind at truth's feet. She wets them with her tears, wipes them with her hair, kisses them and anoints them [7:36–38]. Truth sets what she did beside what the host did not do. Her many sins are let go, because she loved much, and her trust has saved her [7:44–50].
 
-**Faith names the inner form, and the source names the son.** Faith names the inner form, "the Anointed One of God", and is told to keep silent. At once truth says that the inner form will be rejected by the soul's governing centre, killed, and raised (9:18–22). The soul's life is kept by losing it (9:23–27). On the mountain truth's outer form shines from within. The law and the prophetic voice appear beside it, and faith would house all three alike. The cloud covers them, and the source itself names the inner form, "my beloved son" (◊). Truth remains alone (9:28–36). Below, the powers cannot free a seized part, and truth names the whole present state "faithless" (9:37–43). The inner form will be handed over into human hands. The greatest is the one that claims nothing (9:43–48).
+**Chapter 5 (Luke 8:1–25).** Women among us who have been healed serve out of what belongs to them [8:2–3]. The seed that falls into good earth bears a hundredfold [8:5 g, 8:8]. A lamp is put on a lampstand; nothing is hidden that will not come into the open, and so we are to look how we hear [8:16–18]. Truth's mother and brothers stand outside. Its kin are whatever hears its words and does them [8:20–21 ◊]. Crossing the water, truth falls asleep, a squall comes down, and we rouse it; it rebukes the wind and the water, asks where our trust is, and we ask who this is [8:22–25].
 
-**The way toward the centre.** Truth turns toward the centre (9:51 g). The region between does not receive it, and the powers who would burn what does not receive are rebuked (9:51–56). The inner form has nowhere to rest in the soul's settled structures, and the dead inheritance is left behind (9:57–62).
+**Chapter 6 (Luke 8:26–9:17).** Across the water something lives among the tombs with many daimons in it. It names truth son of the Highest God, gives its name as Legion, and the many ask to go into the pigs and are allowed [8:27–32]. What follows is told only in grey verses [8:33–39 g]. A ruler's only daughter, about twelve years old, is dying [8:42]. For the same twelve years another of us has been in a flow of blood, and has spent her whole living on physicians. She touches the fringe of truth's garment from behind, and at once the flow stands still. Truth knows that power has gone out from it: daughter, your trust has saved you [8:43–48]. The waking of the girl is in grey verses [8:49–56 g]. Truth gives the twelve power and authority and sends them out carrying nothing [9:1–3]. What rules one part of us hears of it, and is at a loss: who is this [9:7–9]? The day declines in a desert place. Truth tells the twelve to give the crowd something to eat. They have five loaves and two fish. Truth takes them, looks up, blesses, breaks, and keeps giving them through the twelve. All eat and are fed, and twelve baskets are left over [9:12–17].
 
-Along the way the teaching widens:
-- **Sending.** Further powers are sent before truth into every structure. The source is known only through its truth. The interpreting already holds what gives life, and has only to do it (10).
-- **Turning to the source.** The soul is taught to turn to the source as Father and ask for its living working. The foreign rule is a strong one overcome by a stronger. The self-righteous keeping cleans the outside and leaves the inside full. The interpreting holds the key and does not enter (11).
-- **What the soul holds.** Hypocrisy spreads like leaven. A soul that stores is required in a night. The source feeds and clothes what does not store. The soul waits awake for its lord, who will serve it. Truth's fire divides the soul's household (12).
-- **Rest and the shut door.** A daughter of the origin, bound by the foreign rule, is freed on the day of rest. The rule from within grows from the least seed and works hidden through the whole. The door shuts on parts that were near truth only outwardly (13).
-- **The feast and the lost.** The source fills its feast with what lacks (14). It goes after the one lost part (15).
-- **The soul's holdings.** What the soul holds belongs to another, and serving it cannot go with serving the source. The full state and the empty part are fixed apart by what they loved (16).
-- **The kingdom within.** Only the foreign part comes back to give thanks. The kingdom is within, and first the inner form must be rejected by the soul's present state (17).
-- **Mercy and letting go.** The source hears what cries to it. The part that strikes its own heart goes home set right. Good is the source alone (18:19 ◊). The ruling part that holds much cannot follow. The blind part at the edge of the way calls truth by an inherited name and is given sight (18). The rich part in the outer service receives truth with joy and lets go (19:1–10). Near the centre, the soul expects the rule at once, and is told of a lord who goes away and returns to see what each power did with what it was given (19:11–26).
+**Chapter 7 (Luke 9:18–62).** Truth asks the parts of us that learn: who do you say that I am? One answers: the Anointed One of God. They are told to tell no one, and that the son of the human must suffer, be rejected, be killed, and after three days be raised [9:20–22]. Whatever wants to save its soul destroys it [9:24]. Truth goes up higher to pray. The way it looks becomes other, and the law and the prophets talk with it [9:28–30]. We are heavy with sleep, then fully awake, and see its glory [9:32]. We want to make three tents [9:33]. A cloud covers us, and a voice comes out of it: this is my son, the beloved; hear him [9:34–35]. Below, the parts of us that learn cannot throw out what has taken a boy [9:40]. Truth tells us the son of the human is about to be handed over into the hands of humans [9:44]. We argue over who is greater, and truth stands something small beside itself: the lesser among us is great [9:46–48]. A settled place that keeps its own worship does not receive truth (that it does not is grey, 9:53 g), and two of us want fire from the sky; truth rebukes them [9:52–55]. On the road, the son of the human has nowhere to lay its head; the dead are to bury their own dead; no one who puts a hand to the plough and looks behind is fit for the kingdom [9:57–62].
 
-**At the centre.** Truth teaches in the soul's centre of worship (20:1), and the centre answers at once: it challenges truth's authority and seeks to seize it (20:1–8, 20:19).
-- Asked for its authority, truth asks whether the preparing state came from within or from the soul's natural parts. The governing centre cannot answer, because it reasons from fear (20:1–8).
-- What bears the outer rule's stamp goes back to the outer rule (20:20–26).
-- The part that denies any life beyond the present cannot conceive the risen state (20:27–36).
-- The inner form is not the offspring of the soul's past kingship; it is its lord (20:41–44).
-- Asked when "these things" will be (the coming of the rule from within that the soul expected at once, 19:11; 17:20–37), truth describes the soul's upheaval (21). Its powers are handed over and give witness. Its centre is surrounded. Its lights and its inner powers are shaken. Then it sees the inner form come from within with power, and is told to straighten up. Its words outlast heaven and earth.
+**Chapter 8 (Luke 10:1–28).** Truth sends seventy ahead, two by two, carrying nothing, to say peace to the house they enter and to stay there [10:1–7]. Whether a city receives them or not, the kingdom of God has come near [10:8–11]. Whoever hears them hears truth, and the one who sent it [10:16]. It gives them authority over snakes and scorpions [10:19]. In that hour truth leaps for joy in the holy spirit and gives thanks to the Lord of heaven: what was hidden from the wise has been revealed to what cannot yet speak [10:21 ◊]. No one knows the son except the Father, nor the Father except the son and those to whom the son reveals him [10:22]. Fortunate are the eyes that see what we see [10:23]. What in us is expert in the law asks what it must do to inherit life, is sent back to what it reads, answers rightly, and is told: do this, and you will live [10:25 ◊–28].
 
-**The handing over.** At the feast of passing over, a chosen power hands truth to the governing centre for money (22:1–6). Truth gives the powers its outer form as bread and its life as a new covenant (22:14–22). It tells faith that faith will deny it three times this very day (22:31–34). The denial is fulfilled in the soul's powers as a whole: none stands with truth to the end, and after the dawn the eleven do not believe (24:11). On the mount, truth bends low before the source (22:41). The chosen power hands it over with a kiss, and truth names what is handed over: the son of man (22:47–48). Those who hold it cover its eyes and mock its sight (22:63–64). At day, the governing centre asks the inner names. Truth gives the names back to it, and it condemns what it names (22:66–71).
+**Chapter 9 (Luke 11:1–52).** We are taught to ask the Father for his holy spirit and his kingdom, for his bread day by day, to let go our sins as we let go what is owed us, and not to be brought into testing [11:2–4]. At midnight something in us asks a friend for three loaves; the door is shut, and the friend gets up because of the shamelessness [11:5–8]. We are to ask, seek and knock [11:9]. Nothing that has brought something forth gives a snake for a fish; how much more will the Father from heaven give holy spirit to those who ask [11:11–13]. Something that kept one of us mute is thrown out. Some say it is by Beelzebul; truth answers that it is by the finger of God, and that the strong one guarding his courtyard is overcome by a stronger [11:14–22]. Fortunate are those who hear the word of God and keep it [11:28]. No sign is given [11:29 ◊]. The light is set on the lampstand [11:33]. At the table of the part that keeps the rule by its outside, truth says it cleans the outside of the cup while the inside is full of plunder; the one who made the outside made the inside too [11:38–40]. It tithes every herb and passes by the calling and the love of God [11:42 ◊]. The part that knows the law loads the rest of us with loads it does not touch, builds the tombs of the prophets, and has taken away the key of knowledge [11:46–52].
 
-**Before the outer rule.** The governing centre hands truth to the outer rule with charges the story shows to be false (23:2 ◊). The outer rule asks a name of rule, and truth gives it back (23:3). The partial ruler wants a sign and gets no answer (23:7–9). Three times the outer rule finds no evil. The soul's multitude chooses the part that rose against the centre and killed, and truth is delivered "to their will" (23:18–25).
+**Chapter 10 (Luke 12:1–59).** Truth warns the parts of us that learn against the leaven of the part that keeps the rule by its outside: play-acting. What is covered will be uncovered [12:1–3]. We are not to fear what can only kill the body, but the one with authority after that [12:4–5]. The holy spirit will teach us what to say [12:12]. Something in us whose land bears well says to its soul: rest, eat, drink. That night its soul is demanded back [12:16, 12:19–20]. The ravens do not sow and God feeds them; the lilies neither spin nor weave. Our Father knows what we need; we are to seek his kingdom, and the Father has been well pleased to give it to us [12:24–32 ◊]. We are to keep our lamps burning. The lord who finds his slaves awake has them recline and serves them [12:35–37]. Much will be sought from the one to whom much was given [12:48]. Truth has come to throw fire on the earth, and brings division into the house [12:49–53]. We can test the face of sky and earth, and not this time [12:56]. On the road with the one who has a case against us, we are to be released before we come to the judge [12:58–59].
 
-**The death.** Truth is fixed between two parts that broke the order (23:32–33). Darkness covers the soul at midday, its light fails, and the curtain before the inmost is torn (23:44–45). Truth gives its spirit back into the source's hands (23:46). A part of the governing centre that did not consent, and waited for the rule from within, lays the outer form in a state never used before (23:50–53). The affections prepare their anointing and keep the rest (23:55–56).
+**Chapter 11 (Luke 13:10–28).** Something in us has been bent together for eighteen years and cannot straighten up; truth looses it on the day of rest. The healing itself is told in grey verses [13:10–13 g]. What governs the place where we keep what we were taught is indignant: there are six days for work. Truth answers that every one of us leads an ox or a donkey to water on the sabbath; this daughter of Abraham, bound by Satan eighteen years, must be loosed [13:14–16]. The kingdom is like a grain of mustard thrown into a garden that becomes a tree where the birds settle, and like leaven a woman hides in three measures of flour until the whole is leavened [13:19, 13:21]. The door is shut. Some of us stand outside and knock, saying we ate and drank before the master, and are told: I do not know you, where you are from. We see the just inside and ourselves held outside [13:25–28 ◊].
 
-**The Living One.** At the dawn of the new state, the affections find the outer form gone. The source's messengers name truth "the Living One" and send them to remember what truth said in the outer degree. The powers dismiss it (24:1–11). Two powers walk away from the centre with truth beside them, unrecognised. They know it only by its outer name, and are slow in their will to believe what it told them. At evening, when it takes bread, blesses, breaks and gives, their eyes open. The outer form vanishes once it is recognised (24:13–31). Truth stands among the powers (24:36 g), and they take it for a spirit: they have recognised truth within, not yet as its outer form. It shows hands and feet: it is itself, structured, not an appearance. It asks to receive from them (24:37–43). What is recognised within becomes one with the outer form. The turning and release of every part is to be proclaimed in its name to all the nations of the soul (24:47). Here the attestation ends.
+**Chapter 12 (Luke 14:12–24).** Truth tells the one in us that took it in as a guest to call what cannot repay, and to be repaid at the rising of the just [14:12–14]. Someone in us makes a great dinner and invites many. At the hour, those invited beg off: a field, five yoke of oxen, a wife [14:16–20]. The master of the house, angered, sends into the streets and lanes for whatever has nothing and is crippled, blind or lame. There is still room, and the order goes out to the roads and hedges, to compel them in so that the house may be filled. None of those first invited will taste the dinner [14:21–24].
+
+**Chapter 13 (Luke 15:1–10).** What we love keeps everything good that lives in us, a whole flock of it, and has lost one. The one who lost it goes after it, leaves the rest standing in the desert, finds it, and carries it home on its shoulders, glad [15:4–6]. The second loss happens indoors: whatever keeps the house loses one of ten pieces of silver, lights a lamp, sweeps the whole house and seeks until it finds it [15:8–9]. Above us there is joy over one that changes its mind [15:7, 15:10].
+
+**Chapter 14 (Luke 16:1–31).** Something in us manages what belongs to another and is told it can no longer manage it. It calls in each one that owes and has them write their debts down, fifty, eighty [16:2, 16:4–7]. We are to make friends out of the unjust wealth we hold as our own; nothing can serve two lords [16:9, 16:13]. The part of us that loves silver turns up its nose, and is told that God knows hearts [16:14–15]. The law and the prophets were until John; since then the kingdom is announced, and everything in us forces its way in [16:16]. Something rich in us makes merry every day, while something destitute lies at its gate covered with sores and longing for what falls from the table. Both die. The destitute one is carried to the bosom of Abraham; the rich one is buried [16:19–22]. From Hades it sees Abraham far off and Lazarus with him, and a great chasm fixed between [16:23–26]. It asks for Lazarus to be sent to its father's house, to its five brothers, and is told they have Moses and the prophets [16:27–31].
+
+**Chapter 15 (Luke 17:1–37; 4:27).** If our brother goes wrong and changes his mind, we let it go, seven times in a day [17:3–4]. Ten that are leprous meet truth and are sent to the priests, and as they go they are cleansed. Many were leprous in Israel, and only a foreigner was cleansed [17:12 ◊; 4:27 ◊; 17:14]. One of them sees that it is cured and turns back, giving glory to God, and it is a Samaritan. Truth asks where the nine are [17:15–18]. The kingdom of God does not come with close watching; it is inside us [17:20–21]. Days will come when we long to see one of the days of the son of the human, but first it must suffer and be rejected [17:22, 17:25]. As in the days of Noah and of Lot, we eat and drink, buy and sell, plant and build [17:26–28]. Remember the wife of Lot [17:32]. One will be taken along and the other let go [17:34–35 g].
+
+**Chapter 16 (Luke 18:1–43).** Something that has lost the one it was joined to keeps coming to a judge who fears neither God nor anyone, and is given justice. Will God not do justice for his chosen ones who cry to him day and night [18:2–3, 18:5, 18:7]? Two go up to pray. One prays toward itself and thanks God that it is not like the rest. The other stands far off, beats its chest and asks for mercy, and it is this one that goes home declared just [18:10–14]. The kingdom belongs to such as the little children [18:16]. Something in us that rules calls truth good, and is told that no one is good except one, God the Father [18:18–19 ◊]. It has kept the commandments from youth. It lacks one thing: to sell all and give to the destitute, and follow. It becomes deeply grieved, for it is very rich [18:20–23]. Something blind by the road hears that Jesus the Nazoraean is passing and shouts another name, son of David. It is told to be silent and shouts more. Truth stands still, and it sees again and follows [18:35–43].
+
+**Chapter 17 (Luke 19:1–26).** Something in us that is chief over all that collects for a ruler outside, and holds much, takes truth in, rejoicing [19:2, 19:6]. It gives half of all it holds to what holds nothing, and repays fourfold. Today salvation has come to this house: the son of the human came to seek and to save what was lost [19:8–10]. Near the centre we think the kingdom will appear at once [19:11]. Ten slaves are given ten minas: trade with this while I am coming [19:13]. The one that laid its mina away is judged out of its own mouth. Why did it not put the silver on a bank table [19:22–23]? To everyone who has, more will be given [19:26].
+
+**Chapter 18 (Luke 20:1–44).** Truth teaches at the centre, and what governs our worship there comes upon it [20:1]. Truth asks whether the immersion of John was from heaven or from humans. They cannot say, and truth does not tell them by what authority it acts [20:4–8]. They seek to lay hands on it, and are afraid of the people [20:19]. On the coin is the image of the ruler outside. What is his goes back to him, and what is God's to God [20:24–25]. The part that says there is no rising asks about seven brothers and one wife. Those whom God has deemed worthy of that age and of the rising do not marry, cannot die, and are sons of God [20:27–36 ◊]. Truth asks how the Anointed One can be David's son when David calls him lord [20:41–44].
+
+**Chapter 19 (Luke 21:7–38).** We ask when, and by what sign. Many will come in truth's name; we are not to go after them [21:7–8]. One part of us will rise against another, the ground will shake [21:10–11]. Before all of that we will be seized and handed over, even by our own kin, and given a mouth and a wisdom nothing can withstand. By staying under the load we gain our souls [21:12–19]. Our centre is ringed by armies, and its being made a desert is near [21:20]. There will be signs in sun, moon and stars, and the powers of the heavens will be shaken. Then the son of the human comes from the heavens with much power, and we are to straighten up, because our release is near [21:25–28 ◊]. The fig tree puts out leaves; the kingdom is near; truth's words will not pass away [21:29–33]. We are to keep our hearts from being weighed down [21:34]. By day truth teaches at the centre and by night lodges on the mountain, and everything in us rises at dawn to hear it [21:37–38].
+
+**Chapter 20 (Luke 22:1–71).** The feast is near. Judas, one of the twelve, goes off and agrees a price with what governs our worship, and they agree to give him silver [22:1, 22:3 ◊–5]. At table truth gives the loaf: this is my body, given for you; and the cup: the new covenant in my blood, poured out for you [22:19–20]. The son of the human goes its way, and woe to the one through whom it is handed over [22:22]. Simon says he is ready for prison and death, and is told that today he will disown three times that he knows truth [22:33–34]. That disowning is not told. Truth is drawn away a stone's throw, kneels and prays [22:41]. Judas comes near to kiss it: with a kiss do you hand over the son of the human [22:47–48]? Those holding it cover it, strike it, and tell it to prophesy who struck it [22:63–64]. When day comes, the elders and the high priests and the scribes ask whether it is the Anointed One, whether it is the son of God, and it says: you say that I am [22:66–70].
+
+**Chapter 21 (Luke 23:1–56).** The whole gathering leads truth to the governor with its charges. He asks whether it is the king of the Judeans, and it answers: you say it [23:1–3]. He sends it to the ruler of the edge, who has long wanted to see a sign and gets no answer [23:7–9]. They all cry out for the release of one thrown into prison for uprising and murder. A third time the governor asks what evil this one has done. Their voices prevail, and truth is handed over to their will [23:18–25]. It is crucified between two who did evil [23:32–33]. From the sixth hour to the ninth, darkness covers all of us, the sun has failed, and the curtain of the sanctuary is torn down the middle. Truth calls out: Father, into your hands I set my spirit, and breathes out [23:44–46]. Something in us that sits on the council, good and just, which did not agree with what was done and waits for the kingdom, asks for the body and lays it in stone where no one has yet been laid [23:50–53]. The women who came from the edge see how it is laid, make ready spices, and rest on the day of rest according to the commandment [23:55–56].
+
+**Chapter 22 (Luke 24:1–47).** On the first of the week, at deep dawn, the women come with the spices and do not find the body [24:1, 24:3]. Two men in flashing clothing say to them: why do you seek the Living One among the dead? It has been raised. Remember all it spoke to you at the edge [24:4–6 ◊]. They tell the eleven and all the rest, and it looks like idle talk [24:9, 24:11]. That same day two of us are journeying away from the centre, and truth comes near and journeys with them, and their eyes are held [24:13, 24:15–16]. They describe it to its face as Jesus the Nazarene, a prophet powerful in deed and word, and say they thought it would release Israel [24:19, 24:21]. Truth rebukes them as slow of heart to trust all that was spoken to them: was it not necessary for the Anointed One to suffer and go into its glory [24:25 ◊–26]? At table it takes the loaf, blesses it, breaks it, and is giving it to them. Their eyes are opened, they know it, and it becomes invisible to them [24:30–31]. Truth stands among them, and they think they are seeing a spirit [24:36 g–37]. See my hands and my feet, that I am he myself; a spirit does not have bones, as you see me having [24:39]. While they still do not trust, for joy, it asks whether they have anything to eat [24:41]. … that a change of mind, for release of sins, should be proclaimed upon its name to every people in us [24:47]. Here the attestation ends.
 
 ## 3. The sequence of names
 
-How the names given to the central figure move through the text. "Truth" means Jesus; the inner names describe its inner form.
+How the names given to the central figure move through the text. The chapter tables are in `reading/`.
 
-| Stage | Ref | Name | Speaker | Outcome |
+| Stage | Ref | Name | Speaker | What follows |
 |---|---|---|---|---|
-| Outer name, from a foreign mouth | 4:34 | "Jesus the Nazarene" | foreign occupant | silenced |
-| Inner form, from a foreign mouth | 4:34 | "the holy one of God" | foreign occupant | silenced |
-| The own's name | 4:23 | "physician" | inherited formation (voiced by truth) | expulsion |
-| Inner form, foreign | 4:41 | "the son of God" / known as "the Anointed One" | foreign occupants | silenced |
-| Truth's first self-naming | 5:24 | "the son of man" (authority on earth) | truth | the paralysed part rises |
-| Truth takes up the own's name | 5:31 | "physician" (to the sick) | truth | — |
-| Relation | 5:34 | "the bridegroom" | truth | its removal foretold |
-| Recognised by works | 7:16; 7:22 | "a great prophet"; answered by works | the soul's thoughts; truth | — |
-| Question | 8:25 | "Who then is this?" | the following powers | — |
-| Inner form, foreign | 8:28 | "son of the Most High God" | the occupation | sent out |
-| Outer rule's question | 9:9 g | "Who is this?" | Herod | — |
-| Faith names the inner form | 9:20 | "the Anointed One of God" | faith | silence ordered; rejection foretold |
-| The source names it | 9:35 ◊ | "my beloved son" | the voice from the cloud | truth found alone |
-| Truth names itself and the source | 10:22 ◊ | "the son" / "my Father" | truth | — |
-| Inherited name for sight | 18:38–39 | "son of David" | the blind part | the parts in front try to silence it; truth stops |
-| Inherited name questioned | 20:41–44 | the Anointed One is David's "Lord", not his son | truth | — |
-| Betrayal | 22:48 | "the son of man" | truth | handed over with a kiss |
-| The centre speaks the inner names | 22:67–70 | "the Anointed One", "the Son of God" | governing centre | condemnation |
-| The outer rule's name | 23:3 | "the King of the Jews" | outer rule | "You say so" |
-| After the death | 24:5 | "the Living One" | the source's messengers | dismissed by the powers |
-| The outer name again | 24:19 | "Jesus of Nazareth, a prophet mighty in deed and word" | two powers | "slow of heart" |
-| Self-naming in glory | 24:26 | "the Anointed One… into his glory" | truth | recognition in the breaking of bread |
-| Identity | 24:39 | "I myself" | truth | — |
+| Outer name, from an occupant | 4:34 | "Jesus, Nazarene" | the occupant | muzzled, put out |
+| Inner name, from an occupant | 4:34 | "the holy one of God" | the occupant | muzzled, put out |
+| The fatherland's name | 4:23 | "physician" | the fatherland (voiced by truth) | expulsion |
+| Inner names, from occupants | 4:41 | "the son of God"; known as "the Anointed One" | occupants | not let speak |
+| Sent | 4:43 | "I was sent" | truth | goes on to the other cities |
+| Truth's first self-naming | 5:24 | "the son of the human" (authority on the earth) | truth | the paralysed one gets up |
+| Truth takes up the fatherland's name | 5:31 | "physician" (for those in a bad way) | truth | — |
+| Relation | 5:34 | "the bridegroom" | truth | its being taken away foretold |
+| Lord of rest | 6:5 | "the son of the human", "lord also of the sabbath" | truth | — |
+| Recognised by works | 7:16; 7:19–22 | "a great prophet"; "the one who is coming" (asked) | all; John | answered by what is seen and heard |
+| Question | 8:25 | "Who then is this?" | the learners | — |
+| Inner name, from an occupant | 8:28 | "son of the Highest God" | the occupied man | Legion; the pigs |
+| Question of a partial ruler | 9:9 g | "Who is this?" | Herod | seeks to see truth |
+| Peter names the inner form | 9:20 | "the Anointed One of God" | Peter | told to tell no one; rejection foretold |
+| The voice names it | 9:35 | "my son, the beloved" | the voice from the cloud | "hear him"; truth found alone |
+| Truth names itself and the source | 10:22 | "the son"; "my Father" | truth | — |
+| Good belongs to the one | 18:19 ◊ | "Good teacher" declined: "No one is good except one, God the Father" | the ruler; truth | the one thing lacking |
+| Inherited name, for sight | 18:38–39 | "son of David" | the blind man | told to be silent; truth stands still |
+| Sought and saved | 19:10 | "the son of the human" (came to seek and save the lost) | truth | — |
+| The inherited name questioned | 20:41–44 | the Anointed One is David's "lord"; how his son? | truth | — |
+| Handed over | 22:48 | "the son of the human" | truth | handed over with a kiss |
+| The centre speaks the inner names | 22:67–70 | "the Anointed One"; "the son of God" | the council | "you say that I am" |
+| The governor's name | 23:3 | "the king of the Judeans" | the governor, asking | "you say it" |
+| After the death | 24:5 | "the Living One" | the two men at the tomb | dismissed as idle talk |
+| The outer name again | 24:19 | "Jesus the Nazarene… a prophet powerful in deed and word" | two on the road | rebuked as slow of heart |
+| Self-naming in glory | 24:26 | "the Anointed One… into his glory" | truth | known in the breaking of the loaf |
+| Identity | 24:39 | "I am he myself" | truth | asks for something to eat |
 
 The sequence moves in four steps:
-1. **The inner form is spoken first by what is foreign,** and silenced (4:34 – 8:28).
-2. **Truth speaks it itself** (from 5:24), always in connection with authority, rejection or coming.
-3. **The soul's own faith speaks it** (9:20), **and the source confirms it** (9:35).
-4. **The soul's governing centre and the outer rule speak it and condemn it** (22:67 – 23:3).
+1. **The inner form is spoken first by what is not the soul's own,** and silenced (4:34 – 8:28).
+2. **Truth speaks it itself** (from 5:24), always with authority, rejection, handing over or coming.
+3. **Peter speaks it** (9:20), **and the voice from the cloud confirms it** (9:35).
+4. **The centre and the governor speak it, and condemn what they name** (22:67 – 23:3).
 
-After the death it is the source's messengers who give the name ("the Living One"). The powers recognise truth by an act, not by a name (24:31).
+After the death the name is given by the two men at the tomb ("the Living One"). The two on the road know truth by an act, not by a name (24:30–31).
+
+## 4. Where the read-through goes beyond the chapters
+
+1. The story compresses each chapter reading. It adds nothing the chapter readings do not have, and every place where those readings go beyond the text (their closing lists) applies here too.
+2. Several steps rest on grey verses and are marked where they occur: the catch (5:3–8 g), the outcome of the occupation (8:33–39 g), the waking of the girl (8:49–56 g), the healing of the bent woman (13:10–13 g), the house on the rock (6:47–49 g), and truth standing among them (24:36 g).
+3. Seams in the letter are kept as seams: the catch is not told in the certain text (5:9); the disowning foretold at 22:34 is not told; the entry into Jerusalem is not told (19:11 → 20:1); "they" at 24:37 are not identified.
