@@ -700,3 +700,30 @@ Method: METHOD §6, rewritten for this pass. The English of every printed verse 
 - **Justification and hyphenation.** All running text is justified: Greek, English, introductions, preface and both sets of notes. Hyphenation keeps the word spacing even: English by dictionary (pyphen), Greek by classical syllable division (no break inside a diphthong; consonant groups that can begin a word go with the following vowel, Smyth §140). Translation-note references hang in their own narrow column. The preface is set at the text width with normal paragraph spacing and bold run-in heads, as in the notes. Running heads give the book title on left pages and the section on right pages, and are omitted on opening pages; all page furniture is in Palatino. One rule marks the start of a chapter's notes.
 - **Grid.** Every block shares one text block (the frame, without inner padding): running head, Greek and English, introduction, preface and both sets of notes start and end on the same two edges. Greek and English are equal columns either side of a 14 pt centre gutter, the same gutter as the translation notes; the Luke references stand outside the block in the margin, on the baseline of the verse's first English line. Chapter and preface titles start at the same height. Checked by measuring every line's edges in the PDF, not by eye.
 
+## The correspondential reading redone; 18:19 restored (2026-12-18)
+
+Method: METHOD §11, with the reading rules now stated in `docs/research/correspondence/README.md` §3. This supersedes the entry of 2026-10-14 above where they differ.
+
+### Why
+
+The reading files of 2026-10-14 were made before the method corrections recorded under "Layout and chapter introductions" (2026-10-16). They decoded elements by a fixed label ("truth" for Jesus, "faith" for Peter, "the self-righteous keeping" for the Pharisees), explained instead of telling, moved acts between agents (15:4: "the one part of the soul that has strayed", where the text has the owner lose it), added details, and treated numbers as unreadable or as small amounts. The register and the decisions rested on those files. `README.md` §6 records the course of the corrections.
+
+### What was done
+
+- **Method.** `README.md` rewritten: what correspondence is (function, not substitution); twelve reading rules (function in the passage; keep the agent; keep the location; numbers as the quality of the state, after the library's account of number; pairs; nothing the text does not give; grey verses marked; the story told as story, without glosses; persons as states, no one condemned; Swedenborg as a witness to the key, never his expositions; attested absence is absence; uneven yield recorded, not smoothed). The doubt mark ◊ now covers only the 20 Marcion-only readings.
+- **Reading.** All 22 chapter files rewritten from the printed English. Each is divided at its own seams; each seam gives the text, the story underneath, a lexicon of what each element does there, and dry notes; each chapter closes with the names, the unprinted positions, and a list of every place the reading goes beyond the text. Every file was checked by script against the edition (every verse quoted once, verbatim, with its marks) and read through.
+- **Story, register, decisions.** Rewritten from the new reading. The seams in the letter are kept as seams, not argued closed: the earlier claims that the disowning (22:34) is "fulfilled inwardly" and that 24:37 shows "the inner form not yet known in the outer" are withdrawn. No seam is an inner gap.
+
+### Change to the text
+
+| Verse | Before | Now | Basis |
+|---|---|---|---|
+| 18:19 | εἷς ὁ θεός, "except one, God" (NA27) | εἷς ὁ θεὸς ὁ πατήρ, "except one, God the Father" (Marcionite reading, as printed before 2026-10-14) | METHOD §11 requires an inner break. The argument of 2026-10-14 (T2: "Father" is elsewhere relational, and only here a title) is a pattern of usage, a seam in the letter; and "the Father" stands without a possessive at 9:26, 10:22 and 12:32. Read by function, truth declines "good" and gives it to the one in either form. The witnesses remain divided (Tertullian 4.36.3 without "the Father"), and the NA27 form is a recorded doubt. |
+
+Rebuilt with `batch5.py` and `frontmatter.py`; the JSON changed only at 18:19 and in the preface. PDF regenerated.
+
+### Recorded, no change
+
+- **Marcion-only readings.** None of the 20 breaks the story, and none gives way. Eleven remain recorded doubts, where the story changes with the form: 8:21, 10:21, 11:3, 11:29, 11:42, 13:28, 16:17, 18:19, 21:27, 22:3, 24:25. At the other nine the form makes no difference.
+- **11:29 and 24:25.** The canonical forms point to passages that are absent (11:30–32) or probably absent (24:27, 24:44–46). That is a seam in the letter; both forms run, and the printed forms stand.
+- **Chapter introductions.** The chapter readings list places where the approved introductions go beyond the attested wording (for example 9:32 "half asleep", where the text has the learners fully awake; 11:5–8, where the asker asks and does not knock; 13:19–21, where the text gives no smallness). They are reported for the owner's decision; the introductions are unchanged.

@@ -46,14 +46,14 @@ ENTRIES = [
    'present (Marc. 4.36.4, 6; Pan. 42.11.6, sch. 50; Adam. 92,25–26)',
    [E(50, '»εἶπέ τις πρὸς αὐτόν· διδάσκαλε ἀγαθέ, τί ποιήσας ζωὴν αἰώνιον κληρονομήσω;«'),
     T('4.36.4', '"Denique interrogatus ab illo quodam, Praeceptor optime, quid faciens vitam aeternam possidebo?"')]),
- A('18:19', G('18:19'),
-   'And Jesus said to him, "Why do you call me good? No one is good except one, God.',
+ A('18:19', G('18:19', [('εἰ μὴ εἷς ὁ θεός.', 'εἰ μὴ εἷς ὁ θεὸς ὁ πατήρ.')]),
+   'And Jesus said to him, "Why do you call me good? No one is good except one, God the Father.',
    'present (Marc. 4.36.3, 6; Pan. 42.11.6, sch. 50; Adam. 2,18–19; 92,26–27; Origen, Princ. 2.5.1, 4; Hippolytus, Haer. 7.31.6)',
    [E(50, '»ὁ δέ· μή με λέγε ἀγαθόν. εἷς ἐστιν ἀγαθός ὁ θεός«· προσέθετο ἐκεῖνος »ὁ πατήρ«.'),
     T('4.36.3', '"Sed quis optimus, nisi unus, inquit, deus?"'),
     AD('2,18–19 (1.1)', '[Megethius] …οὐδεὶς ἀγαθὸς εἰ μὴ εἷς, ὁ πατήρ.')],
-   wording=('NA27 (εἰ μὴ εἷς ὁ θεός), the text before Marcion (METHOD §11). Marcion\'s text in its later copies read "God the Father" (ὁ θεὸς ὁ πατήρ): Epiphanius says that Marcion "added \'the Father\'", and the Dialogue and Origen\'s report of the heretics\' use have it (Roth: very likely). Tertullian, the earliest witness, has only "God" ("nisi unus deus"), and Roth allows that the copies differed. '
-            'In the correspondential reading "Father" is everywhere relational (in address, "your Father", "my Father", the Father who gives); only this reading fixes it as a title (docs/research/correspondence/decisions.md, T2). '
+   wording=('Marcionite reading adopted: "God the Father" (ὁ θεὸς ὁ πατήρ) for "God". Epiphanius says that Marcion "added \'the Father\'"; the Dialogue and Origen\'s report of the heretics\' use also have "the Father"; Roth: very likely. Tertullian, the earliest witness, has only "God" ("nisi unus deus"), and Roth allows that the copies differed. '
+            'For the text before Marcion the NA27 wording remains a recorded doubt. Under METHOD §11 the reading does not give way: it does not break the inner story of the attested text, in which both forms run (docs/research/correspondence/decisions.md). '
             'Epiphanius\' "do not call me good" and "one is good" are rated probable only; NA27 is printed for the rest.')),
  A('18:20', G('18:20', [('Μὴ μοιχεύσῃς, Μὴ φονεύσῃς, Μὴ κλέψῃς, Μὴ ψευδομαρτυρήσῃς', 'Μὴ φονεύσῃς, Μὴ μοιχεύσῃς, Μὴ κλέψῃς, Μηδὲ ψευδομαρτυρήσῃς')]),
    'You know the commandments: Do not murder, Do not commit adultery, Do not steal, Do not bear false witness, Honour your father and mother."',
@@ -133,7 +133,7 @@ NOTES = [
   "Tertullian, Marc. 4.36.1–2: two men praying in the temple \"with different minds\", the Pharisee in pride and the tax "
   "collector in humility, \"one rejected and the other went down justified\". He notes that the temple is the Creator's "
   "temple. 18:9 is not cited and is printed in grey.")),
- dict(term='"Except one, God" and the commandments (18:18–23)', cat='textual', refs=['18:18', '18:19', '18:20', '18:22', '18:23'], text=(
+ dict(term='"God the Father" and the commandments (18:18–23)', cat='textual', refs=['18:18', '18:19', '18:20', '18:22', '18:23'], text=(
   "Epiphanius, sch. 50 quotes the exchange: \"Good teacher, what must I do to inherit life of the age?\" \"Do not call me good; "
   "one is good, God\", to which, he says, Marcion \"added 'the Father'\". The Marcionite speaker in the Dialogue of Adamantius "
   "has the same \"except one, the Father\", and Origen reports the heretics' use of it. Tertullian (4.36.3–7), the earliest "
@@ -141,9 +141,10 @@ NOTES = [
   "and lists the commandments in the order \"not to kill, not to commit adultery, not to steal, not to bear false witness, to "
   "love father and mother\". He quotes the command to sell all and give to the destitute, \"and you will have treasure in heaven, "
   "and come, follow me\", and says Christ \"kept the earlier commandments and added what was lacking\", as in Micah 6:8. "
-  "\"The Father\" belongs to the later copies of Marcion's text and is not printed: the text before Marcion is decided by the "
-  "earliest witness together with the correspondential reading, in which \"Father\" is relational throughout and only this "
-  "reading makes it a title (METHOD §11). The order of the commandments and \"give… treasure in heaven\" are printed.")),
+  "The reading \"God the Father\" is printed. Tertullian's form without \"the Father\" is a recorded doubt for the text before "
+  "Marcion; under METHOD §11 it does not replace the Marcionite reading, because both forms run in the inner story of the "
+  "attested text (docs/research/correspondence/decisions.md). The order of the commandments and \"give… treasure in heaven\" "
+  "are printed.")),
  dict(term='Not printed: 18:24–34', cat='excision', refs=['18:23', '18:35'], text=(
   "18:24–30 (the camel and the needle; the reward for leaving home and family) are not cited by any witness and form a "
   "paragraph without an attested verse. 18:31–33, the third prediction of the passion with \"everything written by the "
@@ -194,7 +195,7 @@ NOTES = [
  dict(term='οὐ μή, "not… at all"', cat='translation', refs=['18:17'], text='A double negative, as at 10:19.'),
  dict(term='ἄρχων, "ruler"', cat='translation', refs=['18:18'], text='As at 8:41.'),
  dict(term='ζωὴν αἰώνιον, "life of the age"', cat='translation', refs=['18:18'], text='αἰώνιος, belonging to the age to come. "Eternal life" makes it endless time.'),
- dict(term='εἰ μὴ εἷς ὁ θεός, "except one, God"', cat='translation', refs=['18:19'], text='The wording of canonical Luke, which this edition prints here in place of the later Marcionite "God the Father" (METHOD §11). εἷς ὁ θεός can be read "one, God", "the one God", or "God alone". The word order is kept.'),
+ dict(term='εἰ μὴ εἷς ὁ θεὸς ὁ πατήρ, "except one, God the Father"', cat='translation', refs=['18:19'], text='The Marcionite reading; canonical Luke and Tertullian have εἰ μὴ εἷς ὁ θεός, "except one, God". εἷς ὁ θεός can be read "one, God", "the one God", or "God alone". The word order is kept.'),
  dict(term='Μὴ φονεύσῃς, "do not murder"', cat='translation', refs=['18:20'], text='φονεύω, to murder, not the general word for killing. This text has the commandments in the order murder, adultery.'),
  dict(term='ἐφύλαξα, "I have kept"', cat='translation', refs=['18:21'], text='φυλάσσω, to guard, keep.'),
  dict(term='Ἕν σοι λείπει, "one thing you lack"', cat='translation', refs=['18:22'], text='The reading of this text, without "still".'),

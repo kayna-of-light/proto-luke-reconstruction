@@ -1,6 +1,6 @@
 # Register: where the inner story does not run
 
-Step 3 of the reading (README §2).
+Step 3 of the reading (README §4).
 
 ## Standard
 
@@ -12,75 +12,53 @@ A gap is registered only where the **inner mechanics** of the story fail. That m
 - a person or event referred to but not introduced;
 - a prediction whose fulfilment is not narrated;
 - an arrival that is not narrated;
-- a pattern seen elsewhere that is not repeated;
-- a question whose referent is not in the verse before it.
+- a pattern seen elsewhere that is not repeated, or a word used here and not elsewhere;
+- a question or pronoun whose referent is not in the verse before it.
+
+Where the letter has a seam, the story underneath keeps it (README §3, rule 11). The register does not close a seam by interpretation; it asks only whether the story needs what is not there.
 
 **Witness rules.**
 - `A−` is absent.
 - `U−` is probably absent.
 - `U?` outside an attested pericope is unknown, and comes into question only if the inner mechanics of the certain text require it.
 
-**Result: no gap in the certain text meets this standard.** Six seams were registered in the first version of this file (`dbc6ef5`). All six hold inwardly (§1). What remains are two tensions at Marcion-only wordings (§3).
+**Result: no gap in the certain text meets this standard** (§1). No Marcion-only wording breaks the story (§3).
 
-## 1. Seams tested and found to hold inwardly
+## 1. Seams in the letter, tested
 
 ### The opening (3:1 → 4:31)
 
-- **Seam in the letter:** the preparing state (John) is referred to throughout:
-  - his disciples fast (5:33);
-  - he sends to truth (7:18–20);
-  - he is the messenger "before your face" (7:27);
-  - he taught his disciples to pray (11:1);
-  - "the baptism of John" (20:4).
-
-  But he never enters the story.
-- **Inner mechanics:** the certain text places the preparing state before its own beginning: "The law and the prophets were until John; since then the kingdom of God is proclaimed" (16:16). The story opens at that "since then": the soul as it stands after its preparation, ruled from outside (3:1), into which truth comes down (4:31). The later mentions of John are the preparing state still at work in parts of the soul beside truth (5:33; 7:18–20; 11:1), or remembered (9:7; 20:4). Nothing in the inner story is missing.
-- **Witnesses:** three witnesses attest the opening (Tertullian 4.7.1; Irenaeus; Hippolytus). 3:2–4:15 is attested absent.
+- **Seam:** John is referred to throughout (5:33; 7:18–28; 9:7; 11:1; 16:16; 20:4), but never enters the story.
+- **Test:** the certain text places John before its own beginning: "The law and the prophets were until John; from then the kingdom of God is announced as good news" (16:16). The story begins with the soul ruled from outside (3:1), into which truth comes down (4:31). Nothing in it requires John's preaching or baptism to be told.
+- **Witnesses:** three witnesses attest the opening (Tertullian 4.7.1; Epiphanius 42.11.4–5; Irenaeus 1.27.2). 3:2–4:15 is attested absent.
 
 ### The arrival at the centre (19:11–26 → 20:1)
 
-- **Seam in the letter:** truth is "near Jerusalem" (19:11), and next it is "teaching the people in the temple" (20:1). The entry is not narrated.
-- **Inner mechanics:**
-  - On the approach the soul expects the rule from within to appear at once (19:11).
-  - The parable answers that expectation. The lord goes away to receive the rule, and returns to see what each power did with what it was given (19:12–26).
-  - Then truth is at the centre, teaching (20:1).
-  - The centre's response follows at once: the challenge to truth's authority (20:1–8) and the attempt to seize it (20:19).
-
-  The entry as an event was expected from the pattern of other arrivals. That is a template, not mechanics.
+- **Seam:** truth is "near Jerusalem" (19:11), and next it is teaching in the temple (20:1). The entry is not narrated.
+- **Test:** the approach carries an expectation that the kingdom will appear at once (19:11), and the likeness of the minas answers it: trade while I am coming (19:13). Then truth is at the centre, and the centre answers at once with the question of authority (20:1–8) and the wish to lay hands on it (20:19). The entry as an event is expected only from the pattern of other arrivals.
 - **Witnesses:** 19:29–46 is attested absent (Epiphanius sch. 53); 19:27 is `U−`.
 
 ### "These things" (21:7)
 
-- **Seam in the letter:** "when will these things be?" has no antecedent in the verse before.
-- **Inner mechanics:** the matter of the question is in the certain text:
-  - the soul's expectation that the kingdom will appear at once (19:11);
-  - the lord's return and his reckoning (19:12–26);
-  - the days of the son of man and the coming of the kingdom (17:20–37).
-
-  The question asks when, and by what sign. The answer gives the son of man coming (21:27) and the kingdom near (21:31): the same matter. Between the two, 20:1–44 has emptied every claim of the centre (authority, tribute, the risen state, lineage), so the soul asks when its centre's order will end.
+- **Seam:** "When, then, will these things be?" has no antecedent. The temple stones (21:5–6) are not printed.
+- **Test:** the chapter reading keeps "these things" unnamed. The answer supplies its own content (21:8–36). The story needs no antecedent for the question to be asked.
 - **Witnesses:** 21:5–6 and the paragraphs before it are `U?`, not required.
 
-### Faith's denial (22:34)
+### The disowning (22:34)
 
-- **Seam in the letter:** the denial is foretold in exact terms, and its fulfilment is not narrated.
-- **Inner mechanics:** the foretelling carries the inner content. Faith's readiness, relying on itself (22:33), will fail in the dark, before the new state, and faith will not know truth. The certain text shows that state in the soul's powers as a whole:
-  - none of the following powers stands with truth from the handing over to the tomb; only the affections that came from Galilee are there (23:55);
-  - after the dawn, the eleven, faith among them, do not believe (24:9–11);
-  - two of them do not recognise truth walking beside them (24:16);
-  - all take it for a spirit (24:37).
-
-  Faith's not-knowing is fulfilled inwardly.
+- **Seam:** the disowning is foretold in exact terms, "today… three times", and is not told.
+- **Test:** a prediction whose fulfilment is not narrated is a seam in the letter. The story keeps the foretelling and does not tell the disowning, nor the turning back (22:32 g). Nothing that follows requires it: the next steps are the prayer (22:41), the kiss (22:47–48) and the mocking (22:63–64). The reading does not claim that the disowning is fulfilled elsewhere.
 - **Witnesses:** 22:54–62 is `U?`, not required.
 
-### From recognition to fright (24:31 → 24:37)
+### The kiss and the holding (22:48 → 22:63)
 
-- **Seam in the letter:** truth is recognised and vanishes (24:31). Then "they" are frightened and think they see a spirit (24:37). Who and where "they" are is not said.
-- **Inner mechanics:** this is not an inversion but the next step.
-  1. At 24:31 truth is recognised inwardly, in the giving of the bread, and the outer form vanishes.
-  2. At 24:37 the outer form stands among the powers and is taken for a spirit. The soul has recognised truth within, but not yet as its outer form.
-  3. Truth then shows its hands and feet: "it is I myself", with bones. It asks to eat (24:38–41). What is recognised within becomes one with the outer form.
+- **Seam:** the seizure is not told; "the men who were holding him" (22:63) have no introduction.
+- **Test:** the handing over with the kiss (22:47–48) carries it.
 
-  This is the inner form becoming recognised in the outer: the movement the whole sequence of names shows (story §3).
+### After the loaf (24:31 → 24:37)
+
+- **Seam:** truth is known and becomes invisible (24:31). Then "they" think they see a spirit (24:37). Who "they" are, and where, is not said.
+- **Test:** the chapter reading keeps "they" unidentified. Truth then shows its hands and feet, "I am he myself", and asks for food (24:39–41). The story does not require the return to Jerusalem (24:33–35) to run.
 - **Witnesses:** 24:32 is `U−`; 24:33–35 is `U?`, not required.
 
 ### The end (24:47)
@@ -89,89 +67,93 @@ A gap is registered only where the **inner mechanics** of the story fail. That m
 
 ### Other seams in the letter
 
-| Place | Seam | Why the inner story holds |
+| Place | Seam | Why the story holds |
 |---|---|---|
-| 4:31 | "he came down": no antecedent | Truth enters unnamed. It is first named by the foreign part (4:34). |
-| 4:16 → 4:23 | truth stands up to read; nothing is read | Truth's presence in the inherited formation provokes the claim (4:23) and the expulsion (4:29–30). (4:17–21 and 4:22 are `U−`.) |
-| 8:18 → 8:20 | mother and brothers "standing outside": their arrival not told | "It was reported" carries it; the natural origin stands outside. (8:19 is `A−`.) |
-| 14:12 | the host is not introduced | Truth speaks to the part that received it at its table, as at 7:36 and 11:37. |
-| 17:12 → 4:27 → 17:14 | the lepers make no request | Truth sees and sends; the foreign part's return is the point. (17:13 is `A−`.) |
-| 20:8 → 20:19 | "at that very hour" | Refused an account of authority, the centre seeks to seize truth. |
-| 22:48 → 22:63 | the seizure is not told | The handing over with the kiss carries it. |
-| 23:12 g → 23:18 | "they all cried out together" | The centre and the multitude cry together (23:4 g). |
-| 24:9 | "the eleven" | The power that handed truth over has dropped out of the set. |
-| 24:26 → 24:28 g | no opening of the scriptures | Recognition comes in the bread, not in exposition (24:30–31). (24:27 is `U−`.) |
-| 12:27 → 12:28 ◊ | "How much more you" without the grass | The comparison is carried by the lilies (12:27). |
+| 4:31 | "he came down": no subject named | Truth enters unnamed. It is first named by the occupant (4:34). |
+| 4:16 → 4:23 | truth stands up to read; nothing is read | Truth's presence in the fatherland draws the claim (4:23) and the expulsion (4:29–30). (4:17–21 and 4:22 are `U−`.) |
+| 5:2 → 5:9 | the catch is told only in grey verses | The astonishment (5:9) and the letting go (5:11) are certain. |
+| 7:2 → 7:9 | the centurion's request and the healing are grey | Truth marvels at a trust the certain text does not state (7:9 ◊). |
+| 8:18 → 8:20 | mother and brothers "standing outside": their arrival is not told | "It was reported" carries it. (8:19 is `A−`.) |
+| 9:40 | the speaker is not introduced; the cure is grey | The report that the learners were not able, and the reply (9:41 ◊), are certain. |
+| 14:12 | the host is not introduced, and "also" points back | Truth speaks to the one that took it in as a guest. (14:1–11 is `U?`.) |
+| 14:23 | "compel them": no antecedent | The order and its purpose stand. |
+| 17:12 → 4:27 → 17:14 | the lepers make no request; no speaker introduces 4:27 | Truth sees and sends; the foreigner's return is told (17:15–18). (17:13 is `A−`.) |
+| 20:19 → 20:24 | no question about tribute in the certain text | The coin is shown and the saying given. (20:20–23 are grey.) |
+| 22:3 ◊ → 22:6 g | Judas goes away without "Satan entered" | He acts himself (decisions: 22:3). |
+| 23:22 | "a third time" without a first and second in the certain text | The number stands; the first and second are grey (23:4 g, 23:20 g). |
+| 24:9 | "the eleven" | The one who handed truth over is no longer counted. |
+| 24:26 → 24:28 g | no opening of the scriptures | Truth is known in the loaf (24:30–31). (24:27 is `U−`.) |
+| 12:27 → 12:28 | "how much more you" without the grass | The comparison is carried by the lilies. (12:28a is not in this text.) |
 
 ### The attested orders
 
-These are certain, and the inner story runs in them:
-- **Capernaum before Nazara.** The claim of 4:23 ("what we heard was done at Capernaum") has its ground.
-- **4:27 inside 17:12–14.** The saying about the one cleansed foreigner is fulfilled in front of the reader by the Samaritan (17:15–18).
+These are certain, and the story runs in them:
+- **Capernaum before Nazara.** The claim of 4:23 ("whatever we heard happened at Capernaum") has its ground in what has already been told.
+- **4:27 inside 17:12–14.** The saying about the one foreigner cleansed stands inside the story of the ten, before the Samaritan turns back (17:15–18).
 
 ## 2. Where the story leans on grey verses
 
-These steps are carried by grey verses (printed, unattested inside attested pericopes):
+These steps are carried by grey verses (printed, unattested inside attested pericopes). The chapter readings say so where they occur.
 
 | Step | Certain | Grey |
 |---|---|---|
-| Jairus' daughter | 8:42 (dying) | 8:49–56 (death, waking) |
-| The occupation's outcome | 8:27–28, 30–32 (permission) | 8:33–39 |
-| The centurion's slave | 7:2, 7:9 | 7:3–8, 7:10 |
-| The turn toward the centre | 9:52; 17:11 | 9:51, 9:53 |
-| The bent woman | 13:14–16 | 13:10–13 |
-| The catch of fish | 5:2, 5:9–11 | 5:3–8 |
-| Truth among the powers | 24:37–39, 24:41 | 24:36 |
+| The catch | 5:2, 5:9–11 | 5:3–8 |
+| The dry hand restored | 6:6–7, 6:9 | 6:8, 6:10–11 |
+| The two houses | 6:46 | 6:47–49 |
+| The centurion's slave | 7:2, 7:9 ◊ | 7:1, 7:3–8, 7:10 |
+| Nain | 7:12, 7:14–16 | 7:11, 7:13, 7:17 |
+| The two debtors | 7:36–38, 7:44–48, 7:50 | 7:39–43, 7:49 |
+| The occupation's outcome | 8:27–28, 8:30–32 | 8:26, 8:29, 8:33–39 |
+| The ruler's daughter | 8:42 | 8:40–41, 8:49–56 |
+| The boy below the mountain | 9:40, 9:41 ◊, 9:44 | 9:37–39, 9:42–43, 9:45 |
+| The turn toward the centre | 9:52, 9:54–55; 17:11 | 9:51, 9:53, 9:56 |
+| The return of the seventy | 10:19 | 10:17, 10:20 |
+| The rich man's barns | 12:16, 12:19–20 | 12:17–18, 12:21 |
+| The bent woman | 13:14–16 | 13:10–13, 13:17 |
+| The steward | 16:2, 16:4–7 | 16:1, 16:3, 16:8 |
+| The days of Noah and Lot | 17:26, 17:28, 17:32 | 17:27, 17:29–31, 17:33–35, 17:37 |
+| Zacchaeus | 19:2, 19:6, 19:8–10 | 19:1, 19:3–5, 19:7 |
+| The minas | 19:11, 19:13, 19:22–23, 19:26 | 19:12, 19:14–21, 19:24–25 |
 | The prayer on the mount | 22:41 | 22:39–40, 22:42, 22:45–46 |
-| The parable of the minas | 19:11, 19:13, 19:22–23, 19:26 | 19:12, 19:14–21, 19:24–25 |
+| Before the governor and Herod | 23:1–3, 23:7–9, 23:18–19, 23:22–23, 23:25 | 23:4–6, 23:10–12, 23:20–21, 23:24 |
+| Truth among them | 24:37–39, 24:41 | 24:36, 24:40, 24:42–43 |
 
-## 3. Tensions at Marcion-only wordings
+## 3. The Marcion-only wordings
 
-These are the doubts about the text before Marcion. Decisions are in `decisions.md`.
+These are the doubts about the text before Marcion (README §1). Each is read in its printed form in the chapter readings, and the other form is set beside it there. **None breaks the story.** Under METHOD §11 none gives way. The decisions are in `decisions.md`.
 
-**T1 — 10:21 ◊, "Lord of heaven" (without "Father" in the address and without "and of earth").** Possible inversion, weak to medium.
-- In the certain text the source's working reaches the outer degree:
-  - "authority on earth" (5:24);
-  - "fire on the earth" (12:49);
-  - heaven and earth as a pair (21:33).
-- Addressing the source as lord of the inner degree alone sets the outer degree outside its lordship.
-- The verse keeps "Yes, Father".
+**The story changes with the form; both run.**
 
-**T2 — 18:19 ◊, "No one is good except one, God the Father."** Literalization, medium.
-- Everywhere else in the certain text "Father" is relational:
-  - in address: 10:21; 11:2; 23:46;
-  - with a person: "your Father" (6:36; 12:30), "my Father" (10:22);
-  - as the one who gives: 11:13; 12:32.
-- Only here does it stand as a title in apposition to "God", fixing the relation as the name of a being.
-
-**Both forms run** (no inner reason to prefer either):
-
-| Place | Marcion's text (printed) | Canonical | How each stands |
+| Ref | Printed (Marcion's text) | Canonical (NA27) | How the story changes |
 |---|---|---|---|
-| 11:2 | "may your holy spirit come" | "hallowed be your name" | the printed form is answered by 11:13; the canonical stands without strain |
-| 16:17 | "my words" | "the law" | the printed form matches 21:33; the canonical matches 16:29–31 |
-| 8:21 | question form | statement | both run with 11:27–28 |
-| 11:29 | no sign at all | "except the sign of Jonah" | the printed form matches 23:8–9; the canonical clause points to 11:30–32, which is attested absent (`decisions.md`) |
-| 24:25 | "all that he spoke to you" | "all that the prophets have spoken" | the printed form matches 24:6 and 9:22, 9:44, 17:25; the canonical form leads into 24:27 and 24:44–46, which are probably absent (`decisions.md`) |
-| 23:2 | two further charges | without them | either way they are false charges against the story |
-| 22:3 | no foreign power enters Judas | "Satan entered into Judas" | both run |
-| 9:22 | "after three days" | "on the third day" | a difference of wording, not inner |
+| 8:21 | "who is my mother… except whatever hears my words and does them?" | "my mother and my brothers are those who hear the word of God and do it" | kin by hearing and doing in both; "my words" or "the word of God" (ch05, item 12) |
+| 10:21 | "I thank you, Lord of heaven"; "what was hidden… you revealed" | "I praise you, Father, Lord of heaven and of earth"; "you hid these things… and revealed them" | in the printed form no one is said to hide; in the canonical the Father hides and reveals (ch08, item 10). "And of earth" is absent in 𝔓45 too. |
+| 11:3 | "your bread" | "our bread" | the bread is the Father's, or ours to receive from him (ch09, item 4) |
+| 11:29 | "no sign will be given to it" | "… except the sign of Jonah" | the canonical clause points to 11:30–32, which is attested absent: a seam in the letter, not a break |
+| 11:42 | "the calling and the love of God" | "justice and the love of God" | what is passed by is the calling, or judgement (ch09, item 22) |
+| 13:28 | "all the just"; "held outside" | "Abraham and Isaac and Jacob and all the prophets"; "thrown out" | a holding outside, or an act of expulsion (ch11, item 16) |
+| 16:17 | "my words" | "the law" | truth's words, or the law, are what does not fall (ch14, item 11) |
+| 18:19 | "except one, God the Father" | "except one, God" | none in the act: truth declines "good" and gives it to the one; the Father is named as the one who is good (ch16, item 13) |
+| 21:27 | "from the heavens with much power" | "in a cloud with power and much glory" | the image of the coming changes (ch19, item 11) |
+| 22:3 | without "Satan entered into Judas" | with it | Judas goes of himself, or from what has entered him (ch20, item 2) |
+| 24:25 | "all that he spoke to you" | "all that the prophets have spoken" | the rebuke takes up truth's own words (24:6 ◊), or the prophets' (ch22, item 17) |
 
-**Neutral:** 5:14, 5:24, 6:5, 6:19, 6:20, 6:36–38, 7:9, 8:45, 9:16, 9:35, 9:41, 10:1, 10:22, 10:25, 11:3, 11:38, 11:42, 12:5, 12:8–9, 12:27–28, 12:31–32, 12:38, 12:53, 12:56, 12:58, 13:28, 16:12, 16:23, 17:12, 17:21, 18:20, 18:22, 20:35, 21:27, 22:4, 24:6, 24:21, 24:39.
+**No difference to the story.** 4:27 (ἐν ἡμέραις; Νεεμάν); 7:9 (word order); 8:45 ("who touched me?"); 9:41 (without "and perverse"); 10:25 ("life" for "life of the age"; "do this and you will live", 10:28, answers either); 12:32 ("the Father" for "your Father"); 17:12 (without "who stood far off"); 20:35 ("whom God has deemed worthy"); 24:6 (without "he is not here, but").
+
+**Withdrawn.** Two tensions were registered in the previous version of this file:
+- **T2, 18:19.** It held that "God the Father" fixes "Father" as a title where it is elsewhere relational. That is a pattern of usage, a seam in the letter by the standard above, and it does not hold even as a pattern: "the Father" stands without a possessive at 9:26, 10:22 and 12:32 ◊. Read by function, truth declines "good" and gives it to the one in either form; the ruler's question is about inheriting (18:18).
+- **T1, 10:21.** It held that "Lord of heaven" without "and of earth" sets the outer degree outside the source's lordship. Read by function, the verse is about what is revealed and to whom; nothing in the story turns on the earth's being named. "And of earth" is absent from 𝔓45 as well, so it is not a Marcion-only reading.
 
 ## 4. Elements whose function is not derived (?)
 
-They are read no further than the text allows, and carry no weight here:
-- the lake and the boat;
-- the fish and the nets;
-- the individual names of the twelve, except Simon/Peter and Judas Iscariot;
-- seven, eighteen, eight days, seventy, sixty stadia;
-- the twelve years shared by 8:42 and 8:43;
-- two by two;
-- snakes and scorpions;
-- Gehenna, and who "has authority to cast" there (12:5);
-- the man and the woman as a pair (13:19–21; 15:4–10);
+They are read no further than the text allows, and carry no weight here. The chapter readings list them where they occur.
+- the lake, the boats, the fish and the nets (5:1–11; 8:22–25);
+- the individual names of the twelve, except Simon Peter and Judas Iscariot;
+- eight days (9:28); eighteen years (13:11, 13:16); six days (13:14); sixty stadia (24:13); fifty and eighty (16:6–7), beyond their sharing the factors of a hundred; fourfold (19:8);
+- two by two (10:1); snakes and scorpions (10:19);
+- the pigs, the abyss and the mountain (8:31–33);
+- Gehenna, and the one who "has authority to throw" there (12:5);
+- "strike me under the eye" (18:5);
 - divorce and adultery (16:18);
-- Jericho;
-- The Skull;
-- the new tomb.
+- Jericho; the sycomore-fig; Bethsaida; Emmaus; Arimathea; the Skull;
+- the woman of the seven brothers, marriage, the right hand and the footstool (20:27–44).
