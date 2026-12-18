@@ -135,13 +135,13 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Very early, before it is properly light, the part of us that stayed comes with spices for the dead and finds "
- "nothing to anoint. It is asked why it seeks the Living One among the dead.\n\n"
+ "At deep dawn, the part of us that followed all the way and saw where the body was laid comes with spices for "
+ "the dead and finds nothing to anoint. It is asked why it seeks the Living One among the dead.\n\n"
  "When it tells the rest of us, it sounds like idle talk.\n\n"
- "Later, we are walking away, talking it all over, and truth falls into step beside us and is not recognised. We"
- " describe it to its face by the oldest name we have for it, and tell it how much we had hoped. We are called "
- "slow of heart.\n\n"
- "At the table it takes the bread, blesses it and breaks it, and in that moment our eyes open and it is gone.\n\n"
+ "That same day we are walking away, talking it all over, and something falls into step beside us and is not "
+ "recognised. We describe it to its face, a prophet powerful in deed and word, and tell it what we had thought "
+ "it would be. We are called slow of heart.\n\n"
+ "At the table it takes the loaf, blesses it and breaks it, and in that moment our eyes open and it is gone.\n\n"
  "Then, while we are still afraid it is only a spirit, it asks us to look at its hands and feet, and asks if "
  "there is anything to eat."
 )

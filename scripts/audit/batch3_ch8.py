@@ -106,13 +106,14 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Before truth arrives anywhere in us, something goes ahead of it in pairs, carrying nothing and stopping for no"
- " one. It steps into a house and says one word, peace, and stays wherever that word is taken in. Where it is "
- "not, it shakes off even the dust. Either way, something has come near.\n\n"
- "What goes ahead is given power over everything that bites and stings. But what matters most stays hidden from "
+ "Before what is coming arrives anywhere in us, something goes ahead of it in pairs, carrying nothing and "
+ "greeting no one on the road. It steps into a house and says one word, peace, and stays there, eating what is "
+ "set before it. Where a city will not receive it, it wipes off even the dust. Either way, something has come "
+ "near.\n\n"
+ "What goes ahead is given power over everything that bites and stings. But what matters most was hidden from "
  "the clever and is shown to the very young, and the eyes that see it are called fortunate.\n\n"
- "Then the clever part of us stands up to test it, and asks what it must do. It is handed nothing new. It is "
- "asked how it reads what it already has."
+ "Then the part of us that knows the law stands up to test it, and asks what it must do. It is handed nothing "
+ "new. It is asked how it reads what it already has."
 )
 
 NOTES = [

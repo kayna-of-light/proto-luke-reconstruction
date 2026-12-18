@@ -141,10 +141,12 @@ ENTRIES = [
 OMITTED = []
 
 PREAMBLE = (
- "Some things are only settled at night, high up and alone. When day comes they do not stay up there. They come "
- "down and stand on level ground, where every part of us can reach them, from the centre to the farthest shore.\n\n"
+ "Some things are only settled at night, high up, in prayer. When day comes they do not stay up there. They come"
+ " down and stand on level ground, where every part of us can reach them, from the centre to the farthest shore,"
+ " and power goes out to whatever touches them.\n\n"
  "What is said there turns our accounts upside down. Emptiness is called fortunate, and fullness is told it has "
- "already been paid. Whatever measure we use comes back to us, pressed down and running over.\n\n"
+ "already been paid. What hates us is to be loved, and what takes from us is not to be asked for it back. Give, "
+ "and it comes back pressed down, shaken together and running over, by the very measure we used.\n\n"
  "Then the voice comes closer, right up to the eye. There is a splinter we see very clearly, and something much "
  "larger that we do not see at all.\n\n"
  "We say \"lord, lord\" so easily."

@@ -140,14 +140,14 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "The feast of leaving bondage is near, and something from inside our own circle goes off quietly to agree a "
- "price.\n\n"
- "At the table, truth gives itself away in the plainest things there are: bread broken and handed round, a cup "
- "passed from hand to hand. It has longed to eat this meal.\n\n"
- "The boldest part of us swears it is ready for prison and for death, and is told that before the night is out "
- "it will say it does not know truth at all.\n\n"
- "A stone's throw away, alone, truth kneels. Then someone from the circle comes with a crowd and leans in to "
- "kiss it. Blindfolded, it is struck and told to prophesy who struck it.\n\n"
+ "The feast of bread without leaven is near, and something from inside our own circle goes off to agree a price "
+ "for what has been teaching us.\n\n"
+ "At the table it gives itself away in the plainest things there are: a loaf broken and handed round, a cup "
+ "poured out. It has longed to eat this meal with us.\n\n"
+ "Something in us swears it is ready for prison and for death, and is told that before this day is out it will "
+ "have disowned, from beginning to end, that it knows it at all.\n\n"
+ "Drawn a stone's throw away from us, it kneels. Then someone from the circle comes at the head of a crowd and "
+ "leans in to kiss it. Covered over, it is struck and told to prophesy who struck it.\n\n"
  "When day comes, the highest authority in us sits in judgement and asks it plainly who it is.\n\n"
  "You say that I am."
 )

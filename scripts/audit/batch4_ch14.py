@@ -99,15 +99,16 @@ ENTRIES = [
 OMITTED = []
 
 PREAMBLE = (
- "Whatever manages what we have is about to lose its post, and before it goes it does something strange: it "
- "calls in everything that owes and writes the debts down. Even what was never truly ours can be used to make "
- "friends.\n\n"
+ "Whatever manages what belongs to another is about to lose its post, and before it goes it does something "
+ "strange: it calls in everything that owes and has each one write its own debt down. Even what was never truly "
+ "ours can be used to make friends.\n\n"
  "Nothing serves two masters, and the part of us that loves silver hears that and turns up its nose.\n\n"
- "Then two lives, side by side. One dressed in purple and feasting every day. The other at its gate, in sores, "
- "longing for crumbs, with only the dogs for company. When both are gone, one of them looks up out of the flame "
- "and sees the other far off, across a distance nothing can cross.\n\n"
- "It asks for someone to go back and warn the rest of the house. It is told they already have all they need to "
- "hear."
+ "Then two lives, side by side. One dressed in purple and making merry every day. The other at its gate, in "
+ "sores, longing for what falls from the table, where even the dogs come and lick its sores. When both are gone,"
+ " one of them looks up out of the flame and sees, far off, the father it calls on, and the other held close to "
+ "him, across a distance nothing can cross.\n\n"
+ "It asks for the other to be sent to its father's house, to warn the rest. It is told they already have all "
+ "they need to hear."
 )
 
 NOTES = [

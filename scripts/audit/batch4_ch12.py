@@ -47,10 +47,11 @@ PREAMBLE = (
  "There is a kind of generosity that is really trade. We invite whatever in us can invite us back, and the meal "
  "is paid for before it is eaten.\n\n"
  "Then a great table is laid and the word goes out: come, it is ready now. And everything we thought would come "
- "has something else to do first: land to look at, oxen to try, a marriage that settles everything.\n\n"
- "So the call goes into the streets and lanes, to the poor parts of us, the lame and the blind, the ones we "
- "never thought to ask. They come, and there is still room. Then further out, to the roads and the hedges, until"
- " the house is full.\n\n"
+ "has something else to do first: land to look at, oxen to try, a marriage that keeps it away.\n\n"
+ "The one who laid the table is angered. The call goes into the streets and lanes, for whatever in us has "
+ "nothing, the crippled, the blind and the lame. They are brought in, and there is still room. Then further out,"
+ " to the roads and the hedges, and what is found there is not invited but compelled to come in, so that the "
+ "house may be filled.\n\n"
  "The first guests will not taste it."
 )
 

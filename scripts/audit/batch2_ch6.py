@@ -106,15 +106,17 @@ ENTRIES = [
 OMITTED = []
 
 PREAMBLE = (
- "On the far side of ourselves something lives among the tombs and has worn nothing for years. Ask its name and "
- "it answers with a crowd. It begs not to be sent into the deep, and is allowed to go elsewhere.\n\n"
- "Closer to home, something young is dying just as it should be coming into its fullness, and something else has"
- " been bleeding away for just as long, spending all it has on cures from outside. In the crush it touches only "
- "the very hem, and that is enough. Power goes out, and truth feels it go.\n\n"
+ "On the far side of ourselves something lives among the tombs and has worn nothing for a long time. Ask its "
+ "name and it answers with a crowd. It begs not to be sent into the deep, and is allowed to go elsewhere.\n\n"
+ "Closer to home, something only-born is dying after one whole span of years. For that same whole span something"
+ " else has been bleeding away, spending everything it lived on, and nothing could heal it. In the crush it "
+ "comes up from behind and touches the outermost edge, and the outermost edge is where the power goes out. The "
+ "flow stands still, and the one it went out from knows.\n\n"
  "What we send out after that carries nothing in its hands. What rules us at the edges hears of it and cannot "
  "make sense of what it hears.\n\n"
- "And as the light declines, somewhere bare, we look at what we have to give, and it does not look like enough. "
- "There is more left over than we began with."
+ "And as the day declines, somewhere bare, we are told to feed the crowd ourselves, and we look at all we have. "
+ "It is blessed, broken and handed on through our own hands. Everyone eats and is filled, and there is still "
+ "something left to gather up."
 )
 
 NOTES = [

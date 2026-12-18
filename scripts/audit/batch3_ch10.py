@@ -180,13 +180,14 @@ OMITTED = [
 PREAMBLE = (
  "Nothing whispered in an inner room stays there. What we say in the dark will be heard in the light, and "
  "whatever can only hurt the outside of us can only hurt the outside.\n\n"
- "Part of us has had a good year, and tells its soul it can rest now. That night the soul is asked for back. "
- "Look instead at the birds that keep no storeroom and the flowers that never spin, dressed better than any "
- "king. What we are anxious to store has already been given.\n\n"
+ "Part of our land has borne well, and we tell our soul it has plenty laid up for many years and can rest. That "
+ "night the soul is asked for back. Look instead at the birds that keep no storeroom and the flowers that never "
+ "spin, dressed better than a king in all his glory. What we are anxious about will be added. What has been "
+ "given already is the kingdom.\n\n"
  "So the lamps stay lit and the belt stays fastened, and we listen for a knock. What is found awake will be "
- "served at its own table by the one it was waiting for.\n\n"
- "Then fire, and a house divided against itself. We read the sky without any trouble. We cannot read the time we"
- " are in."
+ "seated at table and served by the one it was waiting for.\n\n"
+ "Then fire, and a household divided, each against its own. We can read the face of the sky and the earth. We "
+ "cannot read the time we are in."
 )
 
 NOTES = [

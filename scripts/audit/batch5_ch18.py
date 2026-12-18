@@ -93,15 +93,15 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Truth is teaching at the very centre now, and whatever has always held authority there comes to ask where its "
- "authority comes from. It answers with a question of its own about the cleansing that came before. Was that "
- "from heaven, or from us? They cannot answer without losing something, so neither does it.\n\n"
+ "What has been teaching us all along is now at the very centre, and whatever has always held authority there "
+ "comes up against it. It asks them about the immersion that came before: was that from heaven, or from humans? "
+ "They cannot answer without losing something, so it does not tell them by what authority it acts.\n\n"
  "Then a coin is held up. Whose face is on it? The same power that counted our years at the very beginning. Give"
- " back to it what carries its face, and to God what carries God's.\n\n"
- "Another part of us does not believe anything rises at all, and tries to make the idea absurd with a riddle "
- "about marriage. Marrying belongs to this age. What rises cannot die.\n\n"
- "At the end, truth asks the last question itself: if the king we come from calls it lord, how can it be his "
- "son?"
+ " back to it what is its own, and to God what is God's.\n\n"
+ "Another part of us does not believe anything rises at all, and asks whose a woman will be who was married to "
+ "one brother after another. Marrying belongs to this age. What rises cannot die.\n\n"
+ "At the end the question turns round once more. The king we come from calls the Anointed One lord. How, then, "
+ "is he his son?"
 )
 
 NOTES = [

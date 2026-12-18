@@ -121,16 +121,16 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Every power in us that rules from outside now has truth in its hands. The one from the edges has wanted to see"
- " it for a long time and hopes for a sign. It gets silence. The one at the centre asks again what wrong it has "
- "done, and finds none. But the voices are louder, and the voices win.\n\n"
+ "What governs our worship hands what has been teaching us over to what rules from outside. The ruler of the "
+ "edges has wanted to see it for a long time and hopes for a sign. It gets silence. The one at the centre asks "
+ "again what wrong it has done, and finds none. But the voices are louder, and the voices win.\n\n"
  "What was locked up for uprising and murder is set free instead.\n\n"
- "At the place of the skull, among those who did evil, truth is put to death. In the middle of the day the sun "
- "fails, and the curtain at the very centre tears down the middle. The last words are not a cry of defeat. They "
- "are a handing over.\n\n"
- "Then someone from the very council that condemned it, who never agreed, asks for the body and lays it in stone"
- " where nothing has lain before. Those who came from the edge watch where it is laid, make ready the spices, "
- "and rest."
+ "At the place of the skull, between two that did evil, it is put to death. In the middle of the day the sun "
+ "fails, and the curtain at the very centre tears down the middle. Its last words hand its spirit over, into the"
+ " Father's hands.\n\n"
+ "Then someone who sits on the council, and never agreed with what it did, asks for the body and lays it in "
+ "stone where nothing has lain before. Those who came with it from the edge see how it is laid, make ready the "
+ "spices, and rest."
 )
 
 NOTES = [

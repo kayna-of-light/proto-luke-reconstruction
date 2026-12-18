@@ -726,4 +726,16 @@ Rebuilt with `batch5.py` and `frontmatter.py`; the JSON changed only at 18:19 an
 
 - **Marcion-only readings.** None of the 20 breaks the story, and none gives way. Eleven remain recorded doubts, where the story changes with the form: 8:21, 10:21, 11:3, 11:29, 11:42, 13:28, 16:17, 18:19, 21:27, 22:3, 24:25. At the other nine the form makes no difference.
 - **11:29 and 24:25.** The canonical forms point to passages that are absent (11:30–32) or probably absent (24:27, 24:44–46). That is a seam in the letter; both forms run, and the printed forms stand.
-- **Chapter introductions.** Only chapters 13 and 1 were corrected by the owner; the other 20 introductions of `68ad5b5` were written in that manner but not reviewed. They are now judged against the attested wording, the corrected reading and the owner's two models; proposals are put to the owner before anything is applied. The introductions are unchanged here.
+- **Chapter introductions.** Only chapters 13 and 1 were corrected by the owner; the other 20 introductions of `68ad5b5` were written in that manner but not reviewed.
+
+## Chapter introductions judged and revised (2026-12-18)
+
+The 20 introductions not corrected by the owner (all but chapters 1 and 13) were judged against the attested wording, the corrected reading (`docs/research/correspondence/reading/`) and the owner's two models. None could stand unchanged. Elaboration that serves the inner sense was kept; what misstated the text, reversed its sense, rested on a grey verse, labelled, decoded or added a motive was changed.
+
+- **Owner's corrections that had been undone.** The fringe as "only the very hem" (8:44); the five loaves as "not enough" and more left over "than we began with" (9:13, 9:17); twelve as an age (8:42); the one who turns back without seeing that he is cured (17:15).
+- **Sense reversed.** "What we are anxious to store has already been given" (12:31–32: these things will be added; the kingdom is given). Smallness read into 13:19–21 (the pair is one that grows into view and one hidden through the whole). The handing over folded into the shaking (21:12: "before all these things").
+- **Text contradicted.** "Half asleep" (9:32: fully awake). "Going on knocking" (11:5–8: the asker asks; shamelessness, not persistence). The leper asking "whether it is wanted" (5:12: "if you want").
+- **Grey verses relied on.** The size of the catch (5:6–7), "under authority" (7:8), "wherever that word is taken in" (10:6), the cup passed round (22:17).
+- **Labels, decoding, added motives.** "Truth" for the central figure throughout; "the boldest part of us"; Passover as "leaving bondage"; "what we want most"; "tries to make the idea absurd"; "none of it will be wrong"; "not a cry of defeat".
+
+Rebuilt with `batch1.py`–`batch6.py` and `frontmatter.py`: only the 20 introductions changed in the JSON. PDF regenerated.

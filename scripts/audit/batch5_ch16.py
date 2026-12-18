@@ -114,12 +114,14 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Some part of us has no one to speak for it, and stands before a judge that fears nothing and no one. It keeps "
- "coming back. In the end it is heard, not because the judge has changed, but because it has not stopped.\n\n"
- "Two parts of us go up to pray. One stands tall and gives thanks that it is not like the others. The other "
- "stays far back, cannot lift its eyes, and beats its chest. Only one of them goes home made just.\n\n"
- "Something rich in us has kept every rule since it was young, and is told the one thing it lacks. It grows very"
- " sad.\n\n"
+ "Some part of us has lost the one it was joined to, and stands before a judge that fears neither God nor "
+ "anyone. It keeps coming back. In the end it is heard, not because the judge has changed, but because it has "
+ "not stopped.\n\n"
+ "Two parts of us go up to pray. One stands and gives thanks that it is not like the others. The other stays far"
+ " back, will not even lift its eyes, and beats its chest. Only one of them goes home made just.\n\n"
+ "Something in us that rules calls what it meets good, and is told that no one is good but one. It has kept the "
+ "commandments since it was young, and is told the one thing it lacks. It is deeply grieved, for it is very "
+ "rich.\n\n"
  "And by the road, something blind hears a crowd going by and asks what it is. It is told a name. It shouts a "
  "different one, louder every time it is told to be quiet."
 )

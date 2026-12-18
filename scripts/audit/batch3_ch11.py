@@ -59,14 +59,13 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Something in us has been held fast for so long that it has forgotten what it was to be free. On the day set "
- "apart for rest, it is loosed.\n\n"
- "Whatever keeps the order of our worship is indignant. There are other days for that. And yet every one of us "
- "unties an animal on that same day and leads it to water.\n\n"
- "What grows in us starts smaller than anything: a seed thrown into our own garden that ends up with birds in "
- "its branches, a little leaven hidden in the whole of the dough until all of it rises.\n\n"
+ "Something in us has been bound for years by what is not its own. On the day set apart for rest, it is loosed.\n\n"
+ "Whatever keeps order in the place where we are taught is indignant. There are other days for that. And yet "
+ "every one of us unties an animal on that same day and leads it to water.\n\n"
+ "What grows in us grows two ways. A seed is thrown into our own garden and becomes a tree the birds can settle "
+ "in. And leaven is hidden in a great mass of flour, where no one sees it, until the whole of it has risen.\n\n"
  "And there is a door. One day it is shut, and some of us are outside, knocking, reminding the master that we "
- "ate and drank with him. He does not know where we are from."
+ "ate and drank in front of him and that he taught in our streets. He does not know where we are from."
 )
 
 NOTES = [

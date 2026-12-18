@@ -153,13 +153,16 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "There are boats in us that stand empty at the shore, their nets washed and put away. Then suddenly there is "
- "more than they can hold, and the strange thing is that what we want most is to let go of all of it.\n\n"
- "After that, what could not move begins to move. What is unclean only asks whether it is wanted. What lies "
- "still is carried in by others and released before it is told to stand. Even the part of us that sits "
- "collecting for someone else is called away from its table.\n\n"
- "Not everything is glad of it. Old cloth does not take a new patch, and old skins do not hold new wine. And on "
- "the day meant for rest, a hand that has gone dry is waiting, while something in us counts what is permitted."
+ "There are boats in us standing empty at the shore, their nets being washed. Then there is a catch, and it "
+ "leaves us astonished, and what follows is not that we keep it. We bring the boats to land, let go of all of "
+ "it, and follow.\n\n"
+ "After that, what could not move begins to move. Something unclean falls on its face. It does not doubt that it"
+ " can be made clean; it asks only whether that is wanted. What lies still is carried in by others and released "
+ "before it is told to stand. Even the part of us that sits at its post, collecting for someone else, is called "
+ "away.\n\n"
+ "Not everything is glad of it. A patch torn from something new only tears the new, and new wine bursts old "
+ "skins. And on the day meant for rest a hand has gone dry, and something in us watches closely to see whether "
+ "it will be healed."
 )
 
 NOTES = [

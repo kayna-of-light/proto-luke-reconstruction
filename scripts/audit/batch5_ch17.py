@@ -64,11 +64,11 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Something in us has grown rich on what others owe, and when the moment comes it comes down in a hurry, glad of"
- " it, and throws its house open. Before anyone asks, it gives to the poor and repays what it took many times "
- "over. It is told: today. Not some day.\n\n"
- "Everything around it expects the kingdom to appear at once. So a story is told about waiting. Something is put"
- " into our hands, and we are told to trade with it until the owner comes back.\n\n"
+ "Something in us is chief over all that collects for a ruler outside, and it is rich. When the moment comes it "
+ "comes down in a hurry, glad of it, and throws its house open. It gives away half of all it holds, and whatever"
+ " it took falsely it gives back many times over. It is told: today. Not some day.\n\n"
+ "Everything around it expects the kingdom to appear at once. So a likeness is told. Something is put into our "
+ "hands, and we are told to trade with it while the one it belongs to is coming.\n\n"
  "One part of us thinks the owner hard, and does nothing with what it was given. It is judged by its own words.\n\n"
  "Whoever has, will be given more."
 )

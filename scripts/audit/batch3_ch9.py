@@ -151,14 +151,14 @@ OMITTED = [
 
 PREAMBLE = (
  "It begins with learning how to ask, and the asking is stranger than we expect. It wants the spirit before "
- "anything else, then bread enough for the day, and it lets go of what is owed to us as easily as it asks to be "
- "let go.\n\n"
- "Sometimes it means knocking at midnight on a door that is already shut, and going on knocking without shame. "
- "And no father hands a snake to a child who asked for fish.\n\n"
- "Then something that kept us dumb goes out, and we speak, and part of us at once suspects the cure. A strong "
+ "anything else, then bread for the coming day, and it asks to be let go because it lets go of everything owed "
+ "to it.\n\n"
+ "Sometimes it means asking at midnight, at a door that is already shut, and what gets the bread in the end is "
+ "not friendship but the shamelessness of it. And no father hands a snake to a son who asked for a fish.\n\n"
+ "Then something that kept us mute goes out, and we speak, and part of us at once suspects the cure. A strong "
  "one keeps its courtyard in perfect peace, until a stronger one comes.\n\n"
- "At the table there is a cup polished only on the outside. Whoever made the outside made the inside too, and "
- "someone has walked off with the key."
+ "At the table there is a cup cleaned only on the outside. Whoever made the outside made the inside too, and "
+ "someone has taken the key away."
 )
 
 NOTES = [

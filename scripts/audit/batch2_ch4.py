@@ -105,14 +105,14 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "Trust turns up where nobody is looking for it, in a part of us that takes its orders from somewhere foreign. "
- "Not even what was chosen trusts like that.\n\n"
+ "Trust turns up where nobody is looking for it, in a part of us that serves a rule from outside and has "
+ "something it values about to die. Not even what was chosen trusts like that.\n\n"
  "At the gate of the city something young is being carried out, and what gave it life is there, asking for "
  "nothing. A touch, and everything that was carrying it stands still.\n\n"
  "From the desert comes a question we have all asked: is this it, or do we wait for something else? No yes comes"
  " back. Only news of what the blind and the lame are doing now.\n\n"
- "And in a respectable house, where nothing has been offered, something with a name in the city comes in from "
- "behind, with oil and tears and hair, and does all that was left undone.\n\n"
+ "And in a respectable house, where nothing has been offered, something with a name in the city stands behind, "
+ "at the feet, with tears and hair and oil, and does all that was left undone.\n\n"
  "Much is let go where much is loved."
 )
 

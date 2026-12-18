@@ -125,10 +125,12 @@ OMITTED = [
 
 PREAMBLE = (
  "Sooner or later the question turns round. Not what everyone else says, but what we say. The right answer "
- "comes, and we are told to keep it to ourselves, because what it means has not happened yet.\n\n"
- "Higher up, in prayer, a face becomes other, and everything old that ever spoke of it stands there talking with"
- " it. We are half asleep. We want to build somewhere to stay. A cloud comes instead, and only one instruction: "
- "listen.\n\n"
+ "comes, and we are told to keep it to ourselves, and in the same breath that what it names must first suffer "
+ "and be rejected.\n\n"
+ "Higher up, in prayer, a face becomes other, and the law we were given and the prophets who called us back "
+ "stand there talking with it. We are heavy with sleep, and then wide awake, and we see. We want to build "
+ "somewhere to stay. A cloud covers us while we are still speaking, and out of it a voice names what we have "
+ "been looking at, and tells us only to hear it.\n\n"
  "Below, we cannot do what we were sent to do. We argue about which of us is greatest, and are shown a child.\n\n"
  "Then we are on the road, behind something that has nowhere to lay its head, and every look back costs us the "
  "furrow."

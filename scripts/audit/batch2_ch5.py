@@ -66,15 +66,16 @@ OMITTED = [
 ]
 
 PREAMBLE = (
- "When what once held us has gone out, what remains begins to give freely of what it has. A life like that is "
- "ready to hear.\n\n"
+ "When what held us has gone out, what is left begins to serve out of what it has. A life like that is ready to "
+ "hear.\n\n"
  "Something falls into good ground and comes back many times over. A lamp is lit, and no one hides it under the "
  "bed. Whatever we have will be added to, and whatever we only seem to have will go, so it matters how we "
  "listen.\n\n"
- "Even family is redrawn. What we came from stands outside asking to see. Whatever hears and does is closer now.\n\n"
- "Then we set out for the other side. Out on the water, while truth sleeps in the boat, the wind comes down and "
- "the water rises. We wake it in a panic, and the water goes flat. It asks where our trust was, and we are left "
- "with a better question than the one we brought."
+ "Even kinship is redrawn. What the voice was born of stands outside, wanting to see it. Whatever hears it and "
+ "does what it says is its mother and its brothers now.\n\n"
+ "Then it says: let us cross to the other side. Out on the water it falls asleep, the wind comes down, and the "
+ "water fills us. We wake it, crying that we are perishing, and the water goes flat. It asks where our trust is,"
+ " and we are left asking what this is, that even the wind and the water obey it."
 )
 
 NOTES = [

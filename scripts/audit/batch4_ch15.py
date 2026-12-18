@@ -88,13 +88,13 @@ OMITTED = [
 
 PREAMBLE = (
  "Something is cleansed in us on the way, while we are still doing what we were told. Most of what is healed "
- "simply walks on. One thing turns back to give thanks, and it is the last thing we would expect: the stranger, "
- "the one from the border country.\n\n"
+ "does not come back. One thing sees that it is cured and turns back to give thanks, and it is the last thing we"
+ " would expect: the stranger, the one from the border country.\n\n"
  "Then the old question comes: when will the kingdom come, and where should we look? Not here, not there, and "
  "not by watching closely. It is already inside.\n\n"
- "Still, there will be days of longing when it cannot be seen. We will eat and drink, buy and sell, plant and "
- "build, and none of it will be wrong, and none of it will be what matters.\n\n"
- "Remember the woman who looked back."
+ "Still, there will be days when we long to see even one of the days that are coming, and cannot. We will eat "
+ "and drink, buy and sell, plant and build, just as it always was in the old days.\n\n"
+ "Remember the wife of Lot."
 )
 
 NOTES = [
